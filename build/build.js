@@ -28,7 +28,7 @@ function walk(dir) {
 }
 
 const sources = [...walk("js"), ...walk("data")].filter(
-  (f) => f.endsWith(".js") && !/(^|[\\/])js[\\/](app|icons)\.js$/.test(f) && !/loader\.js$/.test(f));
+  (f) => f.endsWith(".js") && !/(^|[\\/])js[\\/](app|icons|tech-icons)\.js$/.test(f) && !/loader\.js$/.test(f));
 
 const names = new Set(JSON.parse(read("build/icons-extra.json")));
 for (const f of sources) {
@@ -54,10 +54,22 @@ if (missing.length) console.warn("WARNING: icons not found:", missing.join(", ")
 write("js/icons.js", "window.SITE_ICONS=" + JSON.stringify(icons) + ";\n");
 console.log("icons:", Object.keys(icons).length);
 
+/* ---------- 1b. technology logos (simple-icons) for the case-study stack ---------- */
+{
+  const si = require("simple-icons");
+  const aliases = JSON.parse(read("build/tech-aliases.json"));
+  const bySlug = {};
+  for (const i of Object.values(si)) if (i && i.slug) bySlug[i.slug] = i;
+  const tech = {};
+  for (const slug of new Set(Object.values(aliases))) if (bySlug[slug]) tech[slug] = { p: bySlug[slug].path, c: bySlug[slug].hex };
+  write("js/tech-icons.js", "window.SITE_TECH=" + JSON.stringify(tech) + ";window.SITE_TECH_ALIAS=" + JSON.stringify(aliases) + ";\n");
+  console.log("tech logos:", Object.keys(tech).length);
+}
+
 /* ---------- 2. javascript bundle ---------- */
 const dataFiles = [...read("data/loader.js").matchAll(/"(data\/[^"]+\.js)"/g)].map((m) => m[1]);
 const order = [
-  "js/icons.js",
+  "js/icons.js", "js/tech-icons.js",
   ...dataFiles,
   "js/common.js", "js/router.js",
   "js/home.js", "js/projects.js", "js/project.js", "js/blogs.js", "js/blog.js",

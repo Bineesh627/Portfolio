@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 14,
   slug: "northridge-partners",
+  category: "Websites",
+  industry: "Recruitment",
+  challenge: "Northridge Partners offers talent and hiring solutions, and it needed a landing page that looks professional and explains the offer quickly. Hiring managers should understand what the firm does, see proof, and be able to start a conversation in a click. The client also wanted to change wording later without a developer.",
+  solution: "I built the landing page with React and Vite, using Bootstrap 5 for a desktop-first layout that stays fully responsive. Each section is its own component, and all the text, statistics and menu links live in one content file, so updates are quick. A custom hook handles smooth scrolling and the active menu highlight, and the site deploys directly to Vercel.",
+  features: [
+      "<strong>Hero Section:</strong> A strong headline with key statistics.",
+      "<strong>Solutions, Process and Industries:</strong> Sections that explain what the firm offers and how it works.",
+      "<strong>Social Proof:</strong> Trusted-by logos, impact figures, case studies and testimonials.",
+      "<strong>Contact Call to Action:</strong> Opens a ready hiring email with one click.",
+      "<strong>Single Content File:</strong> All copy, stats and menu links edited in one place.",
+      "<strong>Smooth Navigation:</strong> Custom hook for scrolling, active menu item and closing the mobile menu.",
+      "<strong>Responsive Layout:</strong> Desktop-first design that adapts to tablet and mobile.",
+      "<strong>Simple Deployment:</strong> Detected automatically by Vercel."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Northridge Partners — Strategic Talent Landing Site",
   description: "A desktop-first, fully responsive React landing page for Northridge Partners, a strategic talent and recruitment partner, with a data-driven content file so copy can be edited without touching components.",
   image: "assets/img/projects/new/northridge-hero.webp",

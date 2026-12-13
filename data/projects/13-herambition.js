@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 13,
   slug: "herambition",
+  category: "Websites",
+  industry: "Community",
+  challenge: "Her Ambition is a community that supports women in their careers. Its website had to present the brand with warmth and authority, explain its programmes, and turn visitors into members, participants and partner organisations. Events also change often, so the team needed them to update without editing code.",
+  solution: "I built the Her Ambition website with Next.js and TypeScript, using Framer Motion for smooth transitions. The site includes program cards with detail pop-ups, membership and events sections, career readiness and organisation pages, and founder stories. The Events calendar reads published entries from Contentful through an API route, so the team manages events from a content dashboard.",
+  features: [
+      "<strong>Programme Cards and Pop-Ups:</strong> Clear detail views for each programme.",
+      "<strong>Membership Section:</strong> Explains benefits and how to join.",
+      "<strong>Events Calendar:</strong> Reads published events from Contentful, with date, category, description and registration link.",
+      "<strong>Career Readiness:</strong> A dedicated section for career growth support.",
+      "<strong>For Organisations:</strong> A section aimed at partner companies.",
+      "<strong>Founder and Stories:</strong> Pop-ups with the founder's story and community stories.",
+      "<strong>Testimonials and Contact:</strong> Social proof and an easy way to get in touch.",
+      "<strong>Smooth Animations:</strong> Framer Motion transitions across the site.",
+      "<strong>SEO-Ready:</strong> Metadata set up for search visibility."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "HerAmbition — Women's Leadership & Career Community",
   description: "A premium Next.js website for HerAmbition, a women's leadership and career community, showcasing programs, membership, events and organisation partnerships with smooth Framer Motion interactions.",
   image: "assets/img/projects/new/herambition-hero-portrait.webp",

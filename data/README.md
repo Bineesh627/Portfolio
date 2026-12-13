@@ -16,7 +16,8 @@ Save the file, refresh the browser — done.
 | FAQ | `faq.js` |
 | Certifications | `certifications.js` |
 | Page titles / SEO descriptions | `metadata.js` |
-| Projects | `projects/` (one file per project) |
+| Projects | `projects/` (one file per project). Each has `category` (filter pill), `industry`, optional `duration`, `status`, and `results: [{ value, label }]` for the case-study metric cards |
+| Stats strip (home page) | `profile.js` → `stats` |
 | Blog posts | `blogs/` (one file per post) |
 
 ## Add a project

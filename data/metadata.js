@@ -3,8 +3,8 @@
 SITE_DATA.pagesMetadata = {
   home: {
     title: "",
-    description: "Bineesh S is a tech entrepreneur, AI developer, and cybersecurity specialist. Founder of Fusintech and Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Explore projects, certifications, and blogs.",
-    keywords: "Bineesh S, Bineesh627, Fusintech, Corepro Techno LLP, Portfolio, Founder, CTO, CAIO, Full-Stack Developer, AI Expert, Python Developer, Cybersecurity, Penetration Testing, Ethical Hacking, Machine Learning, Django, React, React Native, Kerala, India"
+    description: "Bineesh S is a tech entrepreneur, AI developer, and cybersecurity specialist. Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Explore projects, certifications, and blogs.",
+    keywords: "Bineesh S, Bineesh627, Corepro Techno LLP, Portfolio, Founder, CTO, CAIO, Full-Stack Developer, AI Expert, Python Developer, Cybersecurity, Penetration Testing, Ethical Hacking, Machine Learning, Django, React, React Native, Kerala, India"
   },
   projects: {
     title: "Projects",
@@ -158,6 +158,6 @@ SITE_DATA.blogsMetadata = {
   "startup-saturday": {
     title: "Reflections on Startup Saturday & Ettack AI",
     description: "How a single afternoon of networking and mentorship at Startup Saturday became the catalyst to accelerate Ettack, our real-world AI initiative.",
-    keywords: "Startup Saturday, SS3 Malappuram, CPA College, Networking, Mentorship, Ettack AI, Fusintech, Tech Startups, Entrepreneurship, Kerala Startups, Bineesh S"
+    keywords: "Startup Saturday, SS3 Malappuram, CPA College, Networking, Mentorship, Ettack AI, Tech Startups, Entrepreneurship, Kerala Startups, Bineesh S"
   }
 };

@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 8,
   slug: "cervical-ai",
+  category: "AI Automation",
+  industry: "Healthcare",
+  challenge: "Detecting cervical cancer early saves lives, but screening depends on specialists who are scarce in many places. Hospitals also cannot freely share patient scans and records, because they are highly sensitive. Training a good AI model normally means collecting that data in one central place, which creates privacy and security risk.",
+  solution: "I built a multimodal AI system that combines clinical data such as age and history with Pap smear images. Federated Learning, using the Flower framework, trains the model locally so raw patient images never leave their source. Grad-CAM heatmaps and SHAP explanations show doctors why a prediction was made. A Django dashboard gives patients and doctors their own secure workflows.",
+  features: [
+      "<strong>Multimodal Analysis:</strong> Fuses clinical data and Pap smear images for more accurate risk prediction.",
+      "<strong>Federated Learning:</strong> Flower-based training that keeps sensitive images on local systems.",
+      "<strong>Grad-CAM Heatmaps:</strong> Highlights the parts of the image that influenced the prediction.",
+      "<strong>SHAP Explanations:</strong> Shows how clinical factors such as age and history affect the risk score.",
+      "<strong>Patient Workflow:</strong> Sign up, upload a report and image, get an instant risk result and view history.",
+      "<strong>Patient Questions:</strong> Patients can ask questions and receive answers from doctors.",
+      "<strong>Doctor Dashboard:</strong> Doctors see high-risk patients and review detailed reports.",
+      "<strong>Role-Based Access:</strong> Separate secure experiences for patients and doctors.",
+      "<strong>Background Training:</strong> New data triggers local training that connects to the federated server."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Cervical AI — Federated Learning Cancer Screening",
   description: "A privacy-preserving multimodal AI system utilizing PyTorch models and the Flower federated learning framework for early cervical cancer detection.",
   image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=800",

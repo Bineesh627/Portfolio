@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 1,
   slug: "rag-chatbot",
+  category: "AI Automation",
+  industry: "Education",
+  challenge: "Colleges publish admission rules, course details, circulars and timetables across PDFs, web pages and notice boards. Students and parents repeat the same questions again and again, and the support desk answers them by hand. A general chatbot is not safe here, because a made-up answer about fees or deadlines can mislead someone. The college needed answers that come only from its own documents and that staff can control.",
+  solution: "I built a Django-based college assistant with a document pipeline behind it. A webpage processor and URL crawler collect the college's pages, and PDF data is processed alongside them. The chatbot answers admission questions from that collected content through a model API. Staff manage prompts, review feedback and watch the system from an admin panel and dashboard, with logging to track errors.",
+  features: [
+      "<strong>Webpage Processor:</strong> Cleans and prepares college web content so it can be used to answer questions.",
+      "<strong>URL Crawler:</strong> Crawls and manages the college URLs that act as the knowledge source.",
+      "<strong>PDF Data Handling:</strong> Reads PDF circulars and documents so answers can come from official files.",
+      "<strong>College Interface:</strong> A user-facing chat page where visitors ask admission and college questions.",
+      "<strong>Prompt Management:</strong> Admins edit and manage the prompts that control how the assistant replies.",
+      "<strong>Model API:</strong> A separate API layer for talking to the language model, so the model can be changed without touching the website.",
+      "<strong>Feedback Collection:</strong> Users can send feedback, which helps staff find weak or wrong answers.",
+      "<strong>Admin Panel and Dashboard:</strong> Secure admin login and a dashboard to oversee content, prompts and usage.",
+      "<strong>Logging:</strong> Application logs are stored so errors and behaviour can be checked later."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "RAG Chatbot — AI College Assistant",
   description: "Developed a college chatbot leveraging Retrieval-Augmented Generation (RAG) in collaboration with the principal. The system employs intelligent agents to extract information from the college website and PDF documents, all managed through a dedicated admin panel for seamless operation.",
   image: "assets/img/projects/project-img1.webp",

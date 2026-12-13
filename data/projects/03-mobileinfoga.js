@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 3,
   slug: "mobileinfoga",
+  category: "Security",
+  industry: "Cybersecurity",
+  challenge: "When you need to understand a phone number, for example while checking a suspicious call, the details are spread across many places. Format, country, carrier, line type and time zone are each found on a different site, and a manual check is slow and easy to get wrong. Security learners and investigators wanted one quick command-line tool that collects it all.",
+  solution: "I built MobileInfoga as a Python command-line tool. You enter a number with its country code, and it validates it and returns a full report in one go. It combines phone number parsing with carrier and region data and a name lookup, then prints everything in a clear list. The project is open source under the MIT licence and welcomes contributions.",
+  features: [
+      "<strong>Number Validation:</strong> Checks whether the number is valid before showing results.",
+      "<strong>Name Lookup:</strong> Shows the Truecaller name and any leaked names linked to the number.",
+      "<strong>Country Details:</strong> Country prefix, country code and country name.",
+      "<strong>Number Formats:</strong> Local, international and national formats side by side.",
+      "<strong>Line, Carrier and Region:</strong> Line type such as mobile, the carrier such as Airtel, location and time zone.",
+      "<strong>Network Codes:</strong> Shows MCC, MNC and PLMN identifier values.",
+      "<strong>Quick Contact Links:</strong> Generates ready WhatsApp and Telegram links for the number.",
+      "<strong>Simple Usage:</strong> One command, one prompt, and the result appears instantly."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "MobileInfoga — OSINT Phone Reconnaissance Toolkit",
   description: "MobileInfoGa is a powerful OSINT tool designed to gather comprehensive details about phone numbers. Utilizing various techniques and integrations, it can retrieve information such as country of origin, carrier details, and potential online associations.",
   image: "assets/img/projects/project-img3.webp",

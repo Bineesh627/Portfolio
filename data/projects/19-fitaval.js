@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 19,
   slug: "fitaval",
+  category: "SaaS",
+  industry: "Fitness",
+  challenge: "Gyms usually run member records, attendance, subscriptions, payments and staff schedules in separate tools. Owners lack a clear picture of the business, the front desk repeats work, members have no simple app, and onboarding a new gym is slow.",
+  solution: "I built Fitaval as one multi-tenant platform with three connected surfaces: a member mobile app built with Flutter, a gym management CRM, and a super-admin console. A unified sign-in portal sends each person to the right place. Gym owners run daily operations, and the platform team verifies gyms and oversees payouts.",
+  features: [
+      "<strong>Member Mobile App:</strong> A Flutter app for Android and iOS.",
+      "<strong>Gym CRM:</strong> Members, attendance, plans, subscriptions and payments.",
+      "<strong>Super-Admin Console:</strong> Gym verification, payouts and platform oversight.",
+      "<strong>Multi-Tenant Design:</strong> Each gym's data stays separate on one platform.",
+      "<strong>Role-Based Access:</strong> Different permissions for owners, staff and members.",
+      "<strong>Unified Sign-In Portal:</strong> One entry point that routes every role correctly.",
+      "<strong>Visibility:</strong> Clear insight into what is happening across gyms and members.",
+      "<strong>Audit and Security:</strong> Visibility into important actions on the platform."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Fitaval — Multi-Tenant Fitness Business Platform",
   description: "A complete fitness-business ecosystem: a member mobile app, a gym management CRM and a super-admin console, giving gym owners, staff, trainers and platform operators one connected system.",
   image: "assets/img/projects/new/cover-fitaval.webp",

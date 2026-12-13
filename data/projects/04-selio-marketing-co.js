@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 4,
   slug: "selio-marketing-co",
+  category: "Websites",
+  industry: "Marketing",
+  challenge: "A marketing company is judged by its own website. Selio needed a site that looks premium and memorable, with motion and depth, while still loading fast and working well on phones. Many animated sites become slow or heavy, which hurts exactly the visitors the company wants to win.",
+  solution: "I built the Selio Marketing Co. site on Next.js 16 and React 19 with TypeScript. GSAP and Framer Motion handle the animations, Lenis gives smooth scrolling, and Three.js and OGL add 3D and WebGL visuals. Tailwind CSS 4 gives a mobile-first layout, and Next.js image and font optimisation plus code splitting keep it quick. The site is live at seliomarketing.com.",
+  features: [
+      "<strong>Next.js 16 App Router:</strong> Modern React framework with server rendering and static generation.",
+      "<strong>Advanced Animation:</strong> GSAP and Framer Motion for smooth, polished motion.",
+      "<strong>Smooth Scrolling:</strong> Lenis scrolling for a fluid, premium feel.",
+      "<strong>3D and WebGL Graphics:</strong> Three.js and OGL for interactive visual effects.",
+      "<strong>Mobile-First Design:</strong> Tailwind CSS 4 layouts that adapt to every screen.",
+      "<strong>Performance Optimisation:</strong> Image and font optimisation with code splitting.",
+      "<strong>Premium Typography:</strong> Inter, Plus Jakarta Sans and Syne font families.",
+      "<strong>Type-Safe Code:</strong> Full TypeScript with ESLint for code quality."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Selio Marketing Co — High-Conversion Landing Platform",
   description: "A freelance web application project built for the Selio Marketing digital agency to display their digital services and handle lead capture.",
   image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",

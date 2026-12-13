@@ -3,7 +3,7 @@
 # BINEESH S: PORTFOLIO KNOWLEDGE
 ## Identity
 Name: Bineesh S
-Roles: AI Engineer, AI Developer, Python Developer, Cybersecurity Expert; also a tech entrepreneur (founder / co-founder of Fusintech, Corepro Techno LLP and Fitaval).
+Roles: AI Engineer, AI Developer, Python Developer, Cybersecurity Expert; also a tech entrepreneur (co-founder of Corepro Techno LLP and Fitaval).
 Location: Alappuzha, Kerala, India
 Work status: Independent (Freelancer). Open for freelance & contract projects.
 Tagline: Freelance AI Engineer and Python Developer specializing in Machine Learning, Deep Learning, and Computer Vision solutions. Dedicated to building advanced intelligent agents, training custom neural networks, and deploying secure full-stack automation pipelines.
@@ -18,7 +18,7 @@ GitHub: https://github.com/Bineesh627
 LinkedIn: https://www.linkedin.com/in/bineesh627
 Hugging Face: https://huggingface.co/bineesh627
 Twitter: https://twitter.com/bineesh627
-Instagram: https://www.instagram.com/dream_boy_.627
+Instagram: https://www.instagram.com/bineesh_s
 Contact page: https://bineeshs.vercel.app/contact
 (WhatsApp button is added automatically by the website when the conversation reaches the closing step.)
 
@@ -36,14 +36,16 @@ Engagement: freelance, contract and milestone-based projects, plus consultations
 Site-stated performance indicators: Core accuracy rating 100%, Security compliance 98%, On-time delivery 95%.
 
 ## Experience summary (newest first)
-- Co-founder & CTO at Fitaval (August 2026 - Present), Part-time, Hybrid
+- Co-founder & CTO at Fitaval (August 2026 - Present), Part-time, Hybrid, PRIICE, PSMO Tirurangadi, Tirurangadi, Malappuram, Kerala 676306
 - Co-founder & CAIO at Corepro Techno LLP (March 2026 - Present), Part-time, Remote, Malappuram, Kerala, India
 - Video Editor & AI Content Creator at Pydart Intelli Corp Pvt Ltd (March 2026 - August 2026), Part-time, Remote, Ernakulam, Kerala, India
-- Founder & CEO at Fusintech [EdTech Platform] (December 2025 - Present), Full-time, Remote, Alappuzha, Kerala, India
 - Cyber Security • Intern at RedTeam Hacker Academy (October 2024 - November 2024), Internship, Remote, Trivandrum, Kerala, India
 
-## All projects (21). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
+## All projects (24). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
 - Nikahcom.in — Matrimonial Advertising & Profile Sharing Website [slug: nikah-com]: A clean, trust-focused website for a matrimonial advertising and profile-sharing service in Kerala, with a transparent four-step process, clear…
+- Rakhi Raj — Developer Portfolio Website [slug: rakhi-raj-portfolio]: A modern, animated dark-theme portfolio I built for a software developer, with a skills showcase, qualifications, interactive bento cards and a…
+- Nahila Nazar — Digital Marketer Portfolio Website [slug: nahila-portfolio]: A premium personal brand website I built for a digital marketer, with an animated hero, expertise and tools sections, an experience timeline,…
+- SmartTuition — Unified School Management Platform [slug: smarttuition]: A full-stack school management platform covering students, teachers, classes, exams, attendance, study materials, announcements and notifications,…
 - Fitaval — Multi-Tenant Fitness Business Platform [slug: fitaval]: A complete fitness-business ecosystem: a member mobile app, a gym management CRM and a super-admin console, giving gym owners, staff, trainers and…
 - Gate Hypermarket — Retail Website with Flyers, Stores & Careers [slug: gate-hypermarket]: A full retail website for Gate Hypermarket in Dubai and Ajman: weekly digital flyers, store locator, blog, careers portal with online applications,…
 - CorePro Sales Hub — Sales CRM Platform [slug: corepro-sales-hub]: A role-based sales CRM for CorePro Techno: lead management with CSV/Excel import, monthly target tracking for sales executives, and a live team…
@@ -98,6 +100,26 @@ Technologies: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, SEO, WhatsApp In
 Summary: A clean, trust-focused website for a matrimonial advertising and profile-sharing service in Kerala, with a transparent four-step process, clear policy pages, testimonials, an FAQ and WhatsApp-first contact.
 Quick facts: Category: Matrimonial Advertising Website; Region: Malappuram · Kerala; Contact: WhatsApp-first; Frontend: React + TypeScript + Vite
 Case study details: Nikahcom.in: Connecting Families with Respect, Privacy & Trust Nikahcom.in is a matrimonial advertising and profile-sharing service based in Malappuram, Kerala. I built its website to feel minimal, trustworthy and community-focused: a predominantly white, mobile-friendly design that families of every age group can read and act on without friction. The Goal The service is not a broker or matchmaking bureau, and the site had to say so clearly. Visitors needed to understand how profiles are received, prepared and shared, what the service does and does not do, and how to reach the team, all without feeling like they were using a complicated portal. What I Built - Home page with a clear value proposition, a visible "not a broker" notice and highlights on privacy, direct family connection and genuine enquiries. - Four-step "How Our Service Works" flow: profile submission, review and preparation, promotion and sharing, and direct family connection. - Principles and advertising policy sections covering independent verification, no outcome guarantees and how subscription fees work. - Testimonials and FAQ sections that answer common questions about the service, verification, subscriptions and profile removal. - WhatsApp-first contact: join and enquiry buttons throughout the site open WhatsApp with a pre-filled message. - Dedicated pages: About Us, Terms & Policy, Privacy Policy and Contact Us, with a footer linking to profile removal requests and social channels. SEO & Discoverability The site ships with canonical URLs, Open Graph and Twitter metadata, geo tags for Malappuram, Kerala and keyword-focused descriptions for local matrimonial searches. The aim: a respectful, transparent site that explains the service honestly and makes the next step a single tap away. Tech Stack - React with TypeScript, built and bundled with Vite - Tailwind CSS with shadcn/ui-style reusable components - Optimised WebP images and responsive layouts - Deployed on Vercel
+
+## Project: Rakhi Raj — Developer Portfolio Website
+Case study page (share this): https://bineeshs.vercel.app/project?slug=rakhi-raj-portfolio
+Live website (share only if asked to see it): https://rakhiraj1904.github.io/
+Technologies: React, Vite, Tailwind CSS, Framer Motion, GSAP
+Summary: A modern, animated dark-theme portfolio I built for a software developer, with a skills showcase, qualifications, interactive bento cards and a contact section.
+Case study details: Rakhi Raj: A Modern Portfolio for a Software Developer I built this portfolio for a client who is a software developer and MCA student, to present her skills and qualifications in a polished, animated design. What I Built - Hero, about, skills, qualifications and contact sections in a dark theme with amber accents. - Interactive bento cards and a custom cursor for a premium feel. - Responsive layout that works from mobile to desktop. Tech Stack React 19, Vite, Tailwind CSS 4, Framer Motion, GSAP and Lucide icons, deployed on GitHub Pages.
+
+## Project: Nahila Nazar — Digital Marketer Portfolio Website
+Case study page (share this): https://bineeshs.vercel.app/project?slug=nahila-portfolio
+Live website (share only if asked to see it): https://nahilanazar.vercel.app/
+Technologies: HTML5, CSS3, JavaScript, Bootstrap, GSAP, SEO
+Summary: A premium personal brand website I built for a digital marketer, with an animated hero, expertise and tools sections, an experience timeline, certifications and a contact form.
+Case study details: Nahila Nazar: A Personal Brand Website for a Digital Marketer I built this portfolio for a client, a digital marketer based in Kerala, to present her skills, tools, experience and certifications in a clean, premium design. What I Built - Animated hero and about sections with a burgundy and dusty-rose brand palette. - Expertise, tools and experience sections, including an animated timeline. - Education, certifications and languages sections. - Contact form that opens a pre-filled email, with no backend needed. Tech Stack HTML5, CSS3, vanilla JavaScript, Bootstrap 5.3 and GSAP with ScrollTrigger.
+
+## Project: SmartTuition — Unified School Management Platform
+Case study page (share this): https://bineeshs.vercel.app/project?slug=smarttuition
+Technologies: React, Vite, Redux Toolkit, Node.js, Express.js, MongoDB, Mongoose
+Summary: A full-stack school management platform covering students, teachers, classes, exams, attendance, study materials, announcements and notifications, built with React, Node.js, Express and MongoDB.
+Case study details: SmartTuition: Manage Better. Communicate Faster. Teach Smarter. SmartTuition is a unified school management platform built for COREPRO TECHNO. It brings students, teachers, classes, exams, attendance and communication into one system. What I Built - Student, teacher, class, section and subject management with teaching assignments and timetables. - Exams, marks and grades for academic tracking. - Attendance, study materials, announcements and notifications for daily school life. - Secure REST API with JWT authentication, role-based access control and request validation. Tech Stack React 19, Vite, Redux Toolkit and Axios on the frontend; Node.js, Express 5 and Mongoose on MongoDB, organised as MVC with a service layer.
 
 ## Project: Fitaval — Multi-Tenant Fitness Business Platform
 Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval
@@ -279,7 +301,7 @@ Content: Welcomed by Kerala Startup Club at Founders Meet-Up 2026 Building conne
 ## Blog post: Reflections on Startup Saturday: Networking, Mentorship, and Ettack AI
 Link (share this): https://bineeshs.vercel.app/blog?slug=startup-saturday
 Published: 27 Dec 2025 | Category: Events | Reading time: 4 min | Tags: Startup Saturday, Networking, Mentorship, AI, Ettack
-Content: My Journey at Startup Saturday: Mentorship, Networking, and the Spark for Ettack As the founder of Fusintech, I am always seeking opportunities to connect with the local startup ecosystem, exchange ideas, and discover new perspectives. Attending the recent Startup Saturday (SS3 – Malappuram) event, held at CPA College, Malappuram on December 27, 2025 , was a defining moment for both my personal entrepreneurial journey and the development of our next big initiative. The event exceeded all my expectations. Compared to past networking events, the caliber of attendees at Startup Saturday was exceptionally high, creating an environment rich with potential and collaborative spirit. I went in hoping to connect with key ecosystem peers, specifically Shaheen, the founder of Neuraq Technologies and Zlaqa AI Labs, and Shibili, the Chairman of RAC. A Crucial Introduction Connecting with Shaheen and Shibili alone would have made the event a success, but the highlight came when Shaheen introduced me to Rafi, the founder of Perpex. Meeting Rafi was a major turning point. He provided powerful motivation, mentorship, and invaluable feedback on my ideas. That single conversation gave me the boost of confidence I needed to push our AI initiatives forward. "Meeting Rafi was the catalyst. His mentorship and insights gave me the exact push I needed to step up our plans for real-world AI deployment." Accelerating Ettack Fueled by the momentum and mentorship from the event, I now feel fully equipped to speed up production on my business venture, Ettack . Ettack is focused on developing and deploying innovative, real-world Artificial Intelligence (AI) solutions that solve tangible problems for businesses and users. Session Highlights Startup Saturday SS3 in Malappuram was designed as a dynamic platform for students and aspiring entrepreneurs to explore how startup ideas are shaped, validated, and transformed into real ventures. The core highlights of the event included: - Idea Validation & Discussion Platform: Refined value propositions and stress-tested entrepreneurial concepts. - Peer-to-Peer Collaboration & Networking: Connected with fellow builders, founders, and peers. - Mentorship Insights: Received feedback and guidance from seasoned industry professionals. - Exposure to Innovation & Startup Culture: Explored local ecosystem trends and startup dynamics. - Future…
+Content: My Journey at Startup Saturday: Mentorship, Networking, and the Spark for Ettack As a tech entrepreneur, I am always seeking opportunities to connect with the local startup ecosystem, exchange ideas, and discover new perspectives. Attending the recent Startup Saturday (SS3 – Malappuram) event, held at CPA College, Malappuram on December 27, 2025 , was a defining moment for both my personal entrepreneurial journey and the development of our next big initiative. The event exceeded all my expectations. Compared to past networking events, the caliber of attendees at Startup Saturday was exceptionally high, creating an environment rich with potential and collaborative spirit. I went in hoping to connect with key ecosystem peers, specifically Shaheen, the founder of Neuraq Technologies and Zlaqa AI Labs, and Shibili, the Chairman of RAC. A Crucial Introduction Connecting with Shaheen and Shibili alone would have made the event a success, but the highlight came when Shaheen introduced me to Rafi, the founder of Perpex. Meeting Rafi was a major turning point. He provided powerful motivation, mentorship, and invaluable feedback on my ideas. That single conversation gave me the boost of confidence I needed to push our AI initiatives forward. "Meeting Rafi was the catalyst. His mentorship and insights gave me the exact push I needed to step up our plans for real-world AI deployment." Accelerating Ettack Fueled by the momentum and mentorship from the event, I now feel fully equipped to speed up production on my business venture, Ettack . Ettack is focused on developing and deploying innovative, real-world Artificial Intelligence (AI) solutions that solve tangible problems for businesses and users. Session Highlights Startup Saturday SS3 in Malappuram was designed as a dynamic platform for students and aspiring entrepreneurs to explore how startup ideas are shaped, validated, and transformed into real ventures. The core highlights of the event included: - Idea Validation & Discussion Platform: Refined value propositions and stress-tested entrepreneurial concepts. - Peer-to-Peer Collaboration & Networking: Connected with fellow builders, founders, and peers. - Mentorship Insights: Received feedback and guidance from seasoned industry professionals. - Exposure to Innovation & Startup Culture: Explored local ecosystem trends and startup dynamics. - Future Collaboration:…
 
 ## Blog post: Honored with Dr. C.V. Raman Foundation Award
 Link (share this): https://bineeshs.vercel.app/blog?slug=dr-cv-raman-award
@@ -295,6 +317,7 @@ Content: A Milestone in My Karate Journey: Achieving Sho Dan Black Belt On 29 De
 Period: August 2026 - Present (current role)
 Employment type: Part-time
 Work mode: Hybrid
+Location: PRIICE, PSMO Tirurangadi, Tirurangadi, Malappuram, Kerala 676306
 What he does / did: Co-founded Fitaval, a multi-tenant fitness business platform, and lead its technology: mobile app, gym management CRM, and super-admin platform. Responsible for product architecture, engineering and the technical roadmap.
 Company website (share only if asked): https://www.fitaval.com/
 
@@ -314,14 +337,6 @@ Location: Ernakulam, Kerala, India
 What he does / did: Working in a part-time remote video editing role, integrating advanced image generation to create video components, designing seamless image-fade animations, and leveraging AI video generation models to build engaging video content.
 Company website (share only if asked): https://www.pydart.in/
 
-## Experience: Founder & CEO at Fusintech [EdTech Platform]
-Period: December 2025 - Present (current role)
-Employment type: Full-time
-Work mode: Remote
-Location: Alappuzha, Kerala, India
-What he does / did: Founded fusintech, an innovative EdTech platform leveraging AI for personalized learning experiences.
-Company website (share only if asked): https://www.fusintech.com
-
 ## Experience: Cyber Security • Intern at RedTeam Hacker Academy
 Period: October 2024 - November 2024 (completed)
 Employment type: Internship
@@ -336,11 +351,11 @@ Company website (share only if asked): https://redteamacademy.com/
 - SSLC Examination (Secondary School Certificate), St. Thomas Higher Secondary School, Karthikapally, graduation/completion 29 Feb 2020. Successfully completed secondary education, laying a strong foundation in core academic subjects and developing essential skills.
 
 ## Skills and proficiency
-- Frontend: HTML (Expert), CSS (Expert), JavaScript (Advanced), Bootstrap (Advanced), React (Intermediate), UI/UX (Intermediate)
-- Backend: Django (Advanced), Python (Expert), MongoDB (Advanced), MySQL (Expert)
-- Tools: Git (Advanced), Docker (Basic), Figma (Intermediate), VS Code (Expert), Linux (Expert), Postman (Advanced), Burp Suite (Intermediate), Nmap (Intermediate)
+- Frontend: HTML (Expert), CSS (Expert), JavaScript (Advanced), Bootstrap (Advanced), React (Intermediate), UI/UX (Intermediate), TypeScript (Intermediate), Tailwind CSS (Intermediate), Next.js (Intermediate), Vite (Intermediate), TanStack Start (Intermediate), Framer Motion (Intermediate), GSAP (Intermediate), React Native (Intermediate), Expo (Intermediate), Flutter (Intermediate), Dart (Intermediate)
+- Backend: Django (Advanced), Python (Expert), MongoDB (Advanced), MySQL (Expert), Node.js (Intermediate), Express.js (Intermediate), Firebase (Intermediate), SQLite (Intermediate)
+- Tools: Git (Advanced), Docker (Basic), Figma (Intermediate), VS Code (Expert), Linux (Expert), Postman (Advanced), Burp Suite (Intermediate), Nmap (Intermediate), Vercel (Intermediate)
 - Cybersecurity: Penetration Testing (Expert), Vulnerability Assessment (Advanced), Network Security (Advanced), Ethical Hacking (Expert), Security Auditing (Advanced), Incident Response (Intermediate), Risk Assessment (Advanced)
-- AI & ML: Machine Learning (Expert), Deep Learning (Advanced), Natural Language Processing (Advanced), Computer Vision (Intermediate), TensorFlow (Advanced), PyTorch (Intermediate), Data Analysis (Expert), AI Model Development (Expert)
+- AI & ML: Machine Learning (Expert), Deep Learning (Advanced), Natural Language Processing (Advanced), Computer Vision (Intermediate), TensorFlow (Advanced), PyTorch (Intermediate), Data Analysis (Expert), AI Model Development (Expert), LangChain (Intermediate), Scikit-Learn (Intermediate), NumPy (Intermediate), Pandas (Intermediate)
 - Entrepreneurship: Business Strategy (Expert), Product Development (Advanced), Market Research (Advanced), Financial Planning (Intermediate), Team Leadership (Expert), Project Management (Advanced), Innovation Management (Expert)
 
 ## Awards and achievements

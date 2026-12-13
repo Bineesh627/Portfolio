@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 11,
   slug: "uplixo",
+  category: "Websites",
+  industry: "Career Services",
+  challenge: "Students, people returning to work and working professionals often struggle with resumes, LinkedIn profiles and career direction. UpliXo needed a website that explains its career readiness and consulting services clearly, builds trust, and makes it easy to start a conversation.",
+  solution: "I built the UpliXo website with TanStack Start, React 19 and Tailwind CSS v4. It presents each service and programme in a clean, animated layout, and a built-in chatbot answers common questions. Terms and Privacy pages are included, and the site is set up for simple Vercel deployment, so every push to GitHub redeploys it automatically.",
+  features: [
+      "<strong>Career Services:</strong> Resume (ATS-friendly) and LinkedIn optimisation, portfolio development and career consultation.",
+      "<strong>Programmes:</strong> Clear descriptions of offerings such as Campus to Corporate and Back to Career.",
+      "<strong>Built-In Chatbot:</strong> Answers visitor questions about the services.",
+      "<strong>Animated Experience:</strong> A loading screen and polished motion throughout the page.",
+      "<strong>Legal Pages:</strong> Terms and Privacy pages included.",
+      "<strong>Modern Stack:</strong> TanStack Start, React 19 and Tailwind CSS v4.",
+      "<strong>Easy Deployment:</strong> Vercel configuration is included for one-step deploys.",
+      "<strong>Fully Responsive:</strong> Works across phones, tablets and desktops."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "UpliXo — Career Readiness & Consulting Platform",
   description: "A modern marketing and consulting website for UpliXo, a career-guidance partner for students, career returnees and working professionals, featuring an AI chat assistant and animated, high-polish UI.",
   image: "assets/img/projects/new/cover-uplixo.webp",

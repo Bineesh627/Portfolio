@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 16,
   slug: "kaizer-lars",
+  category: "Websites",
+  industry: "Retail",
+  challenge: "KAIZER LARS is a premium phone case and tech accessory brand. It needed a storefront with a bold, minimal identity in strict black and white, where colour appears only inside the products themselves. The shopping experience still had to be complete, with search, cart, wishlist and account areas, and feel smooth on every device.",
+  solution: "I built the store as a single-page application with React and TanStack Start, styled with Tailwind CSS. A monochrome design system with bold typography keeps the look consistent. The home page, shop, collections and product pages are connected through slug-based routing, and predictive search, a cart drawer, a wishlist and an account area complete the shopping flow. It is live on Vercel.",
+  features: [
+      "<strong>Monochrome Design System:</strong> Black, white and neutral tones only, with bold typography.",
+      "<strong>Home Page:</strong> Hero, category cards, trending products with filter tabs and new arrivals.",
+      "<strong>Shop and Collections:</strong> Filterable product browsing.",
+      "<strong>Product Detail Pages:</strong> Individual pages with slug-based routing.",
+      "<strong>Predictive Search:</strong> A search overlay that shows matches as you type.",
+      "<strong>Cart Drawer:</strong> Slide-out cart with a live item counter.",
+      "<strong>Wishlist:</strong> Save products with a live counter.",
+      "<strong>Account Area:</strong> Profile, orders, addresses and wishlist.",
+      "<strong>Reviews and Newsletter:</strong> Verified customer reviews and an email sign-up banner."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "KAIZER LARS — Premium Phone Case E-Commerce Storefront",
   description: "A monochrome luxury e-commerce storefront for phone cases and tech accessories, with predictive search, cart drawer, wishlist, product pages, collections and an account area.",
   image: "assets/img/projects/new/cover-casemark.webp",

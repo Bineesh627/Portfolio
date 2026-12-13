@@ -58,23 +58,6 @@ SITE_DATA.experienceData = [
     date: "March 2026 - August 2026"
   },
   {
-    id: 4,
-    socials: [
-      { type: "linkedin", url: "https://in.linkedin.com/company/fusintech" },
-      { type: "website", url: "https://www.fusintech.com/" }
-    ],
-    pid: "PID_8829",
-    status: "ACTIVE",
-    title: "Founder & CEO",
-    company: "Fusintech [EdTech Platform]",
-    location: "Alappuzha, Kerala, India",
-    link: "https://www.fusintech.com",
-    employmentType: "Full-time",
-    workMode: "Remote",
-    description: "Founded fusintech, an innovative EdTech platform leveraging AI for personalized learning experiences.",
-    date: "December 2025 - Present"
-  },
-  {
     id: 5,
     socials: [
       { type: "instagram", url: "https://www.instagram.com/redteamacademy/" },

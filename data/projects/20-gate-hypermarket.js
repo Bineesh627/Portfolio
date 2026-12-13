@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 20,
   slug: "gate-hypermarket",
+  category: "Websites",
+  industry: "Retail",
+  challenge: "Gate Hypermarket has four stores, and its shoppers want to see weekly flyers and find the nearest branch with the right hours. The marketing and HR teams also needed to update promotions, stores and job openings on their own, without waiting for a developer.",
+  solution: "I built a fast, mobile-friendly React website with a secure admin panel. Shoppers browse promotions and digital flyers and find store details, while candidates apply through a careers page with CV upload. Staff manage pages, SEO, stores, flyers, blog posts and job applications from the admin area.",
+  features: [
+      "<strong>Digital Flyers and Promotions:</strong> Weekly offers that are easy to browse.",
+      "<strong>Store Pages:</strong> Address, opening hours and phone lines for each of the four branches.",
+      "<strong>Careers Portal:</strong> Job listings with CV upload for applicants.",
+      "<strong>Applicant Tracking:</strong> Applications move from Pending to Hired.",
+      "<strong>Admin Panel:</strong> Manage pages, SEO, stores, flyers and blogs.",
+      "<strong>Blog:</strong> Articles with their own SEO settings.",
+      "<strong>Secure Access:</strong> Admin sign-in protects the management area.",
+      "<strong>Mobile-Friendly:</strong> A layout designed for shoppers on phones."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Gate Hypermarket — Retail Website with Flyers, Stores & Careers",
   description: "A full retail website for Gate Hypermarket in Dubai and Ajman: weekly digital flyers, store locator, blog, careers portal with online applications, and an admin panel to manage all content and SEO without code.",
   image: "assets/img/projects/new/gate-hero.webp",

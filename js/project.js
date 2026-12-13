@@ -75,38 +75,95 @@
       image: meta.image || project.image
     });
 
-    var specs = (project.specs || [])
-      .filter(function (x) { return x.label !== 'RELEASE_MODULE'; })
-      .map(function (x) {
-        return '<div class="spec-row"><span class="k">' + esc(S.humanize(x.label)) + '</span><span class="v">' + esc(x.value) + '</span></div>';
-      }).join('');
 
-    var gallery = (project.gallery && project.gallery.length)
-      ? '<h3 class="h5 mt-5 mb-3">Screenshots</h3><div class="row g-3">' +
-        project.gallery.map(function (url, i) {
-          return '<div class="col-sm-6"><div class="gallery-item" data-idx="' + i + '">' +
-            '<img src="' + url + '" alt="' + esc(project.title) + ' screenshot ' + (i + 1) + '" loading="lazy" onerror="this.src=\'' + FALLBACK + '\'"><span>View full size</span></div></div>';
-        }).join('') + '</div>'
-      : '';
+    /* technologies only: drop features/practices that are not tools (edit project.stack to override) */
+    var NOT_TECH = /^(mobileapp|webcrm|multitenant|rolebasedaccess|seo|responsivedesign|cmsadminpanel|federatedlearning|explainableai|bilingualui|llmstxt|serviceworker)$/;
+    var stackTags = project.stack || project.tags.filter(function (t) { return !NOT_TECH.test(String(t).toLowerCase().replace(/[^a-z0-9]/g, '')); });
+    var shots = (project.gallery && project.gallery.length) ? project.gallery : [project.image];
+    var multi = shots.length > 1;
+    var status = project.status || (project.liveUrl ? 'Live' : (project.githubUrl ? 'Open Source' : 'Completed'));
+
+    function metaCard(icon, k, v, cls) {
+      return '<div class="cs-meta-card' + (cls ? ' ' + cls : '') + '"><span class="cs-meta-ic">' + ic(icon, 22) + '</span><div><div class="k">' + k + '</div><div class="v ' + (cls || '') + '">' + esc(v) + '</div></div></div>';
+    }
+    var metaCards = '<div class="cs-meta">' +
+      metaCard('building-2', 'Industry', project.industry || 'General') +
+      metaCard('layers', 'Type', project.category || 'Project') +
+      (project.duration ? metaCard('clock', 'Duration', project.duration) : metaCard('code', 'Technologies', stackTags.length + ' used')) +
+      metaCard('activity', 'Status', status, status === 'Live' ? 'live' : '') +
+    '</div>';
+
+    var challenge = esc(project.challenge || ''), solution = esc(project.solution || ''), features = project.features || [];
+
+    function tile(icon, title, html) {
+      return '<section class="cs-tile"><span class="cs-tile-ic">' + ic(icon, 22) + '</span>' +
+        '<div><h2>' + title + '</h2><div class="cs-tile-body">' + html + '</div></div></section>';
+    }
+    function sectionHead(title) { return '<h2 class="cs-sec">' + ic('sparkles', 18) + ' ' + title + '</h2>'; }
+
+    var tiles = (challenge || solution)
+      ? '<div class="cs-tiles">' + (challenge ? tile('target', 'The Challenge', '<p>' + challenge + '</p>') : '') + (solution ? tile('lightbulb', 'The Solution', '<p>' + solution + '</p>') : '') + '</div>' : '';
+    var featuresHtml = features.length
+      ? sectionHead('Key Features') + '<ul class="cs-features">' + features.map(function (f) { return '<li>' + ic('check', 18) + '<span>' + f + '</span></li>'; }).join('') + '</ul>' : '';
+    var TI = window.SITE_TECH || {}, ALIAS = window.SITE_TECH_ALIAS || {};
+    function techIcon(t) {
+      var key = String(t).toLowerCase().replace(/[^a-z0-9]/g, ''), slug = ALIAS[key] || key, i = TI[slug];
+      if (!i) return '<i class="mono">' + esc(String(t).replace(/[^A-Za-z0-9]/g, '').slice(0, 2)) + '</i>';
+      return '<i class="logo" style="--c:#' + i.c + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + i.p + '"/></svg></i>';
+    }
+    var stackHtml = sectionHead('Technology Stack') + '<div class="cs-stack">' + stackTags.map(function (t) {
+      return '<span class="cs-stack-item">' + techIcon(t) + esc(t) + '</span>';
+    }).join('') + '</div>';
+    var results = (project.results && project.results.length)
+      ? sectionHead('Results &amp; Impact') + '<div class="cs-results">' + project.results.map(function (r) {
+          return '<div class="cs-result"><div><strong>' + esc(r.value) + '</strong><span>' + esc(r.label) + '</span></div>' + ic('trending-up', 22) + '</div>';
+        }).join('') + '</div>' : '';
+    var details = (project.liveUrl || project.githubUrl)
+      ? '<div class="cs-actions cs-actions-end">' +
+          (project.liveUrl ? '<a href="' + project.liveUrl + '" target="_blank" rel="noopener noreferrer" class="btn-brand justify-content-center">' + ic('globe', 18) + ' Visit live website</a>' : '') +
+          (project.githubUrl ? '<a href="' + project.githubUrl + '" target="_blank" rel="noopener noreferrer" class="' + (project.liveUrl ? 'btn-ghost' : 'btn-brand') + ' justify-content-center">' + ic('github', 18) + ' View repository</a>' : '') +
+        '</div>' : '';
+
+    var showcase = '<div class="cs-showcase"><div class="cs-glow" aria-hidden="true"></div>' +
+      '<div class="cs-bezel"><div class="cs-frame">' +
+        '<img id="cs-main" class="cs-shot" src="' + shots[0] + '" alt="' + esc(project.title) + ' screenshot 1" onerror="this.onerror=null;this.src=\'' + FALLBACK + '\'">' +
+      '</div></div>' +
+      (multi ? '<button type="button" class="cs-arrow prev" id="cs-gprev" aria-label="Previous image">' + ic('chevron-left', 22) + '</button>' +
+               '<button type="button" class="cs-arrow next" id="cs-gnext" aria-label="Next image">' + ic('chevron-right', 22) + '</button>' +
+               '<div class="cs-dots" id="cs-dots">' + shots.map(function (u, i) {
+        return '<button type="button" data-i="' + i + '" aria-label="Show image ' + (i + 1) + '"></button>';
+      }).join('') + '</div>' : '') +
+    '</div>';
 
     document.getElementById('app').innerHTML =
-      '<section class="section page-top"><div class="container">' +
-        '<a href="/projects" class="back-link">' + ic('arrow-left', 16) + ' Back to projects</a>' +
-        '<header class="mb-4"><span class="eyebrow">Case study · Project 0' + project.id + '</span>' +
+      '<section class="section page-top cs"><div class="container cs-wrap">' +
+        '<nav class="lib-crumbs" aria-label="Breadcrumb">' + ic('house', 15) + '<a href="/projects">Projects</a><span aria-hidden="true">›</span><span>' + esc(project.title) + '</span></nav>' +
+        '<header class="cs-head"><span class="cs-badge">Case Study</span>' +
           '<h1 class="cs-title">' + esc(project.title) + '</h1>' +
-          '<div class="tag-row">' + project.tags.map(function (t) { return '<span class="chip primary">' + esc(t) + '</span>'; }).join('') + '</div></header>' +
-        '<div class="row g-4">' +
-          '<div class="col-lg-4 order-lg-2"><aside class="card-x cs-side">' +
-            '<h4>' + ic('layers', 18, 'text-primary-x') + ' Project details</h4>' +
-            '<div class="spec-row"><span class="k">Project name</span><span class="v">' + esc(project.title) + '</span></div>' +
-            specs +
-            '<div class="spec-row"><span class="k">Tech stack</span><div class="tag-row mt-1">' + project.tags.map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join('') + '</div></div>' +
-            (project.liveUrl ? '<a href="' + project.liveUrl + '" target="_blank" rel="noopener noreferrer" class="btn-brand w-100 justify-content-center mt-3">' + ic('globe', 18) + ' Visit live website</a>' : '') +
-            (project.githubUrl ? '<a href="' + project.githubUrl + '" target="_blank" rel="noopener noreferrer" class="' + (project.liveUrl ? 'btn-ghost' : 'btn-brand') + ' w-100 justify-content-center mt-3">' + ic('github', 18) + ' View repository</a>' : '') +
-          '</aside></div>' +
-          '<div class="col-lg-8 order-lg-1"><div class="card-x cs-content"><div class="rich">' + project.caseStudyContent + '</div>' + gallery + '</div></div>' +
-        '</div>' +
+          '<p class="cs-lead">' + esc(project.description) + '</p></header>' +
+        showcase + metaCards + tiles + featuresHtml + stackHtml + results + details +
       '</div>' + (project.gallery && project.gallery.length ? lightboxHtml() : '') + '</section>';
+
+    /* showcase carousel */
+    var gi = 0;
+    function showShot(i) {
+      gi = (i + shots.length) % shots.length;
+      var m = document.getElementById('cs-main');
+      m.src = shots[gi]; m.alt = project.title + ' screenshot ' + (gi + 1);
+      document.querySelectorAll('#cs-dots button').forEach(function (b, n) { b.classList.toggle('active', n === gi); });
+    }
+    if (multi) {
+      document.getElementById('cs-gprev').addEventListener('click', function () { showShot(gi - 1); });
+      document.getElementById('cs-gnext').addEventListener('click', function () { showShot(gi + 1); });
+      document.getElementById('cs-dots').addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (b) showShot(parseInt(b.getAttribute('data-i'), 10));
+      });
+      showShot(0);
+    }
+    if (project.gallery && project.gallery.length) {
+      document.getElementById('cs-main').addEventListener('click', function () { openLb(gi); });
+      document.getElementById('cs-main').style.cursor = 'zoom-in';
+    }
 
     S.refreshIcons();
 
@@ -114,10 +171,7 @@
 
     var lb = document.getElementById('cs-lb');
     lb.style.display = 'none';
-    document.querySelectorAll('.cs-gallery-item').forEach(function (el) {
-      el.addEventListener('click', function () { openLb(parseInt(el.getAttribute('data-idx'), 10)); });
-    });
-    lb.addEventListener('click', closeLb);
+        lb.addEventListener('click', closeLb);
     document.getElementById('cs-stage').addEventListener('click', function (e) { e.stopPropagation(); });
     document.getElementById('cs-close').addEventListener('click', closeLb);
     var nx = document.getElementById('cs-next'), pv = document.getElementById('cs-prev');

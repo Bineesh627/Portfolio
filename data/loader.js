@@ -32,6 +32,9 @@
 
     /* projects (one file each; order here = order on the site) */
     "data/projects/21-nikah-com.js",
+    "data/projects/24-rakhi-raj-portfolio.js",
+    "data/projects/23-nahila-portfolio.js",
+    "data/projects/22-smarttuition.js",
     "data/projects/19-fitaval.js",
     "data/projects/20-gate-hypermarket.js",
     "data/projects/10-sales-crm.js",

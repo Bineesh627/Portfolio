@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 18,
   slug: "innoverse",
+  category: "Websites",
+  industry: "Education",
+  challenge: "INNOVERSSE.AI teaches AI video creation in Malayalam. The course needed a website that explains what students will learn, shows real student work as proof, and makes enrolment simple. It also had to load quickly for learners across Kerala and the wider Malayalam-speaking community.",
+  solution: "I built a lightweight landing and showcase site in HTML, CSS and JavaScript, deployed on Vercel. The home page presents the course, pricing offer and instructor, with clear enrolment buttons. A separate Student Work Showcase page displays what learners have made. SEO files, a sitemap and llms.txt make the site easy for search engines and AI tools to understand.",
+  features: [
+      "<strong>Course Landing Page:</strong> Course promise, pricing offer and registration in one page.",
+      "<strong>Instructor Profile:</strong> Introduces the founder and lead instructor.",
+      "<strong>Curriculum Overview:</strong> AI video creation, Google Veo, Google AI Studio, prompt engineering, AI product photography, CapCut editing and growth.",
+      "<strong>Student Work Showcase:</strong> A dedicated page with learner results.",
+      "<strong>Testimonials:</strong> Student feedback loaded from a data file.",
+      "<strong>Clear Enrolment Path:</strong> Prominent buttons and WhatsApp support.",
+      "<strong>Search and AI Discovery:</strong> Sitemap, robots.txt, llms.txt and llms-full.txt.",
+      "<strong>Fast Static Hosting:</strong> Plain HTML, CSS and JavaScript on Vercel."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "INNOVERSSE — AI Video Creation Masterclass Website",
   description: "A high-converting, SEO-optimised course website for INNOVERSSE, a Malayalam AI video creation masterclass, with a student-work showcase, testimonials and direct enrollment flow. Built with HTML, CSS and JavaScript.",
   image: "assets/img/projects/new/innoverse-founder.webp",

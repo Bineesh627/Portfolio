@@ -239,5 +239,107 @@ SITE_DATA.skillsData = [
     levelLabel: "Expert",
     category: "entrepreneurship",
     icon: "assets/img/skills/innovation-management.svg"
+  },
+  /* Added from technologies used in projects: set the right levelLabel for each (Expert | Advanced | Intermediate | Basic) */
+  {
+    name: "TypeScript",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Tailwind CSS",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Next.js",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Vite",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "TanStack Start",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Framer Motion",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "GSAP",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "React Native",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Expo",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Flutter",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Dart",
+    levelLabel: "Intermediate",
+    category: "frontend"
+  },
+  {
+    name: "Node.js",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Express.js",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Firebase",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "SQLite",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "LangChain",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Scikit-Learn",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "NumPy",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Pandas",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Vercel",
+    levelLabel: "Intermediate",
+    category: "tools"
   }
 ];
+;

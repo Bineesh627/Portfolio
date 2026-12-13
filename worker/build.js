@@ -54,7 +54,7 @@ add("identity", "bineesh who about overview introduction profile", lines(
   `# BINEESH S: PORTFOLIO KNOWLEDGE`,
   `## Identity`,
   `Name: ${P.name}`,
-  `Roles: ${P.hero.roles.join(", ")}; also a tech entrepreneur (founder / co-founder of Fusintech, Corepro Techno LLP and Fitaval).`,
+  `Roles: ${P.hero.roles.join(", ")}; also a tech entrepreneur (co-founder of Corepro Techno LLP and Fitaval).`,
   `Location: ${P.location}`,
   `Work status: ${P.about.facts.find((f) => f.label === "Work")?.value || "Freelancer"}. ${P.cta.availability}.`,
   `Tagline: ${P.hero.description}`,

@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 21,
   slug: "nikah-com",
+  category: "Websites",
+  industry: "Matrimonial",
+  challenge: "Families who approach the service need to understand clearly what it does. It is not a broker, and the site had to say this plainly while explaining how profiles are received, prepared and shared. Visitors also expect a calm, trustworthy and mobile-friendly experience, with an easy way to talk to the team.",
+  solution: "I built a clean, minimal white website for the community, based on Community Connect Hub, with React and TanStack Start. The Home, About Us and Contact pages explain the service, with a clear four-step process, principles and advertising policy. FAQs, testimonials and WhatsApp-first contact help visitors take the next step.",
+  features: [
+      "<strong>Clear Service Notice:</strong> States that the service is not a broker.",
+      "<strong>Four-Step Process:</strong> A simple How Our Service Works flow.",
+      "<strong>Principles and Advertising Policy:</strong> Explains how the service operates.",
+      "<strong>Testimonials:</strong> Reviews presented in clean cards.",
+      "<strong>FAQ Section:</strong> Collapsible questions and answers.",
+      "<strong>WhatsApp-First Contact:</strong> Join and contact buttons with pre-filled messages.",
+      "<strong>Core Pages:</strong> Home, About Us and Contact Us, plus Terms and Privacy.",
+      "<strong>Simple, Trustworthy Design:</strong> White layout with clean typography that works on mobile."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Nikahcom.in — Matrimonial Advertising & Profile Sharing Website",
   description: "A clean, trust-focused website for a matrimonial advertising and profile-sharing service in Kerala, with a transparent four-step process, clear policy pages, testimonials, an FAQ and WhatsApp-first contact.",
   image: "assets/img/projects/new/cover-nikahcom.jpg",

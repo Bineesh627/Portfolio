@@ -1,6 +1,6 @@
 /* =====================================================================
    home.js — home page sections
-   Hero · About · Services · Why Choose Me · Experience · Awards ·
+   Hero · Stats strip · About · Experience · Awards ·
    Skills · Qualifications · Testimonials · FAQ · WhatsApp CTA
    ===================================================================== */
 (function () {
@@ -33,6 +33,35 @@
         '<img src="' + esc(P.hero.image) + '" alt="' + esc(P.hero.imageAlt) + '">' +
       '</div></div>' +
     '</div></div></section>';
+  }
+
+  /* ------------------------------ STATS STRIP ------------------------------ */
+  function statValue(x) {
+    if (x.value) return x.value;
+    var pad = function (n) { return n < 10 ? '0' + n : String(n); };
+    if (x.key === 'projects') return D.projectsData.length + '+';
+    if (x.key === 'domains') return pad(D.projectsData.reduce(function (a, p) { return a.indexOf(p.category) < 0 ? a.concat(p.category) : a; }, []).length);
+    if (x.key === 'technologies') return D.skillsData.length + '+';
+    if (x.key === 'years') {
+      var M = ['january','february','march','april','may','june','july','august','september','october','november','december'], first = null;
+      D.experienceData.forEach(function (e) {
+        var m = /([A-Za-z]+)\s+(\d{4})/.exec(String(e.date || ''));
+        if (!m || M.indexOf(m[1].toLowerCase()) < 0) return;
+        var d = new Date(+m[2], M.indexOf(m[1].toLowerCase()), 1);
+        if (!first || d < first) first = d;
+      });
+      var yrs = first ? Math.floor((Date.now() - first.getTime()) / 31557600000) : 0;
+      return pad(yrs) + (yrs ? '+' : '');
+    }
+    return '';
+  }
+
+  function stats() {
+    return '<section class="stats-strip" aria-label="Portfolio statistics"><div class="container"><div class="stats-bar">' +
+      P.stats.map(function (x) {
+        return '<div class="stat-item"><span class="stat-ic">' + ic(x.icon, 26) + '</span>' +
+          '<div><div class="stat-val">' + esc(statValue(x)) + '</div><div class="stat-lbl">' + esc(x.label) + '</div></div></div>';
+      }).join('') + '</div></div></section>';
   }
 
   function heroName() {
@@ -73,51 +102,6 @@
           '</div>' +
           '<a class="btn-brand" href="/contact">' + esc(P.about.buttonLabel) + ' ' + ic('arrow-right', 16) + '</a>' +
         '</div>' +
-      '</div></div></section>';
-  }
-
-  /* ----------------------------- SERVICES ----------------------------- */
-  function services() {
-    var tone = ['', 'violet', 'accent', ''];
-    var cards = D.servicesData.map(function (s, i) {
-      return '<div class="col-md-6"><div class="card-x hoverable service-card">' +
-        '<div class="d-flex align-items-center justify-content-between">' +
-          '<span class="icon-box ' + (tone[i % 4]) + '">' + ic(s.icon, 22) + '</span>' +
-          '<span class="chip ' + (tone[i % 4] || 'primary') + '">' + esc(S.humanize(s.status)) + '</span>' +
-        '</div>' +
-        '<h3>' + esc(s.title) + '</h3>' +
-        '<p>' + esc(s.description) + '</p>' +
-        '<ul class="check-list">' + s.features.map(function (f) { return '<li>' + ic('check-circle', 16) + '<span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
-      '</div></div>';
-    }).join('');
-    return '<section class="section section-alt" id="services"><div class="container">' +
-      head('Services', 'My Services', 'Tactical engineering &amp; high-performance solutions') +
-      '<div class="row g-4">' + cards + '</div></div></section>';
-  }
-
-  /* --------------------------- WHY CHOOSE ME -------------------------- */
-  function whyChooseMe() {
-    function meter(label, pct) {
-      return '<div class="meter"><div class="row-top"><span>' + label + '</span><span>' + pct + '%</span></div>' +
-        '<div class="track"><div class="fill" style="width:' + pct + '%"></div></div></div>';
-    }
-    var tone = ['', 'violet', 'accent'];
-    var pillars = D.whyChooseMeData.map(function (e, i) {
-      return '<div class="col-12"><div class="card-x feature-card">' +
-        '<span class="icon-box ' + tone[i % 3] + '">' + ic(e.icon, 22) + '</span>' +
-        '<div class="flex-grow-1"><h3>' + esc(e.title) + '</h3><p>' + esc(e.description) + '</p>' +
-        '<div class="feature-stat"><span>' + esc(S.humanize(e.statLabel)) + '</span><span>' + esc(S.humanize(e.statValue)) + '</span></div></div>' +
-      '</div></div>';
-    }).join('');
-    return '<section class="section" id="why-choose-me"><div class="container">' +
-      head('Why me', 'Why Choose Me', 'Systems reliability metrics &amp; project execution parameters') +
-      '<div class="row g-5 align-items-start">' +
-        '<div class="col-lg-5"><div class="card-x p-4" style="position:sticky;top:100px">' +
-          '<h3 class="h5 mb-1">' + esc(P.performance.title) + '</h3>' +
-          '<p class="text-muted small mb-4">' + esc(P.performance.subtitle) + '</p>' +
-          P.performance.meters.map(function (m) { return meter(m.label, m.value); }).join('') +
-        '</div></div>' +
-        '<div class="col-lg-7"><div class="row g-3">' + pillars + '</div></div>' +
       '</div></div></section>';
   }
 
@@ -206,12 +190,19 @@
       '<div class="row g-3 justify-content-center" id="skills-grid"></div></div></section>';
   }
 
+  function techLogo(name) {
+    var T = window.SITE_TECH || {}, A = window.SITE_TECH_ALIAS || {};
+    var key = String(name).toLowerCase().replace(/[^a-z0-9]/g, ''), i = T[A[key] || key];
+    return i ? '<div class="ph tech" style="--c:#' + i.c + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + i.p + '"/></svg></div>'
+             : '<div class="ph">' + esc(String(name).substring(0, 2).toUpperCase()) + '</div>';
+  }
+
   function renderSkills(cat) {
     var list = D.skillsData.filter(function (s) { return s.category === cat; });
     document.getElementById('skills-grid').innerHTML = list.map(function (skill) {
       var logo = skill.icon
         ? '<img class="logo" src="' + skill.icon + '" alt="' + esc(skill.name) + ' logo" onerror="this.style.display=\'none\'">'
-        : '<div class="ph">' + esc(skill.name.substring(0, 2).toUpperCase()) + '</div>';
+        : techLogo(skill.name);
       return '<div class="col-6 col-md-4 col-lg-3"><div class="card-x hoverable skill-card">' + logo +
         '<h4>' + esc(skill.name) + '</h4><span class="level ' + String(skill.levelLabel).toLowerCase() + '">' + esc(skill.levelLabel) + '</span></div></div>';
     }).join('');
@@ -349,7 +340,7 @@
   function render() {
     S.setMetadata(D.pagesMetadata.home);
     document.getElementById('app').innerHTML =
-      hero() + about() + services() + whyChooseMe() + experience() + awards() +
+      hero() + stats() + about() + experience() + awards() +
       skills() + qualifications() + testimonials() + faq() + cta();
     initHero(); initAwards(); initSkills(); initFaq(); initCta();
     S.refreshIcons();

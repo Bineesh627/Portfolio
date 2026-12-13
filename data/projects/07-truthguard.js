@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 7,
   slug: "truthguard",
+  category: "AI Automation",
+  industry: "Media",
+  challenge: "False news spreads faster than anyone can check it by hand. People needed a quick way to test a piece of text or a link and see how likely it is to be fake. The tool also had to learn from real users, because no model is perfect and corrections from the community make it better over time.",
+  solution: "I built TruthGuard with Django 4.2 and a TensorFlow and Keras LSTM neural network. A user pastes text or a URL and gets an instant prediction. Users can vote on results and submit corrections, and admins review those corrections. The platform includes user accounts and profile management, a prediction history, and an admin dashboard to track activity and manage the system.",
+  features: [
+      "<strong>Real-Time Detection:</strong> Analyses pasted text or a URL with an LSTM model.",
+      "<strong>User Accounts:</strong> Sign up, log in and manage a personal profile and password.",
+      "<strong>Prediction History:</strong> Users can review all their past predictions and results.",
+      "<strong>Community Voting:</strong> Vote on predictions to help improve accuracy.",
+      "<strong>Correction Feedback:</strong> Submit corrections when a prediction looks wrong.",
+      "<strong>Admin Dashboard:</strong> System statistics and an overview of platform activity.",
+      "<strong>User and Activity Management:</strong> Add, edit and remove users, and track activity and system events.",
+      "<strong>Feedback Review:</strong> Admins approve or reject user corrections.",
+      "<strong>Data Export:</strong> Export prediction data for further analysis."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "TruthGuard — LSTM-Based Fake News Detector",
   description: "A Django-based web application that uses a TensorFlow/Keras LSTM neural network to detect fake news from text or URLs in real-time.",
   image: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&q=80&w=800",

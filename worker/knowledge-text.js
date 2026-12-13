@@ -9,7 +9,6 @@ const KNOWLEDGE_TEXT = `
 - Style: Self-taught, proactive, focused on practical, secure and explainable technology.
 
 ## Current Roles & Ventures
-- Fusintech (Dec 2025 - Present): Founder & CEO. An EdTech platform using AI for personalized learning. Website: https://www.fusintech.com
 - Corepro Techno LLP (Mar 2026 - Present): Co-founder & Chief AI Officer (CAIO), Malappuram, Kerala. Leads AI strategy, product innovation and AI-powered software. Website: https://www.coreprotechno.com
 - Fitaval (Aug 2026 - Present): Co-founder & CTO, part-time, hybrid work mode. A multi-tenant fitness business platform with a member mobile app (Flutter), gym management CRM and super-admin console (React). Website: https://www.fitaval.com
 
@@ -81,5 +80,5 @@ const KNOWLEDGE_TEXT = `
 - GitHub: https://github.com/Bineesh627
 - Hugging Face: https://huggingface.co/bineesh627
 - Twitter/X: https://twitter.com/bineesh627
-- Instagram: https://www.instagram.com/dream_boy_.627
+- Instagram: https://www.instagram.com/bineesh_s
 `;

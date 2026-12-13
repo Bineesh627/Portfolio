@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 2,
   slug: "reciperave",
+  category: "Websites",
+  industry: "Food & Community",
+  challenge: "Most recipe websites are static pages. People can read a recipe, but they cannot easily share their own, follow cooks they like, save recipes for later or talk with other food lovers. Home cooks wanted one friendly place to discover dishes from many cuisines and be part of a community around cooking and baking.",
+  solution: "I built RecipeRave as a Django community platform. Members register, publish and manage their own recipes, and explore others by cuisine, meal type, ingredients or difficulty. They can rate, comment, bookmark, build collections and follow favourite cooks. Cooking videos sit beside recipes, and an admin panel lets administrators moderate users and submissions.",
+  features: [
+      "<strong>Recipe Management:</strong> Members upload, edit and manage their own recipes.",
+      "<strong>Search and Filtering:</strong> Find recipes by cuisine, meal type, ingredients or difficulty level.",
+      "<strong>Recipe Collections:</strong> Group recipes by theme, occasion or personal preference.",
+      "<strong>Cooking Videos:</strong> Tutorial videos shown alongside recipes for visual guidance.",
+      "<strong>Ratings and Comments:</strong> Community feedback, tips and experiences on every recipe.",
+      "<strong>Bookmarking:</strong> Save recipes to come back to later.",
+      "<strong>User Profiles and Follow:</strong> Profile pages and a follow feature to keep up with favourite cooks.",
+      "<strong>Social Sharing:</strong> Share recipes with friends on other platforms.",
+      "<strong>Feedback System and Admin Panel:</strong> Users send suggestions, and administrators manage accounts and moderate submissions."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "RecipeRave — Culinary Community & Recipe Sharing Platform",
   description: "Join a vibrant community of food lovers on RecipeRave! Follow your favorite home cooks and culinary creators, explore a diverse collection of recipes, and share your own delicious creations with the world, just like your favorite photo-sharing platform.",
   image: "assets/img/projects/project-img2.webp",

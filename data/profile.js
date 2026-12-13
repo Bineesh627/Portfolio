@@ -50,6 +50,17 @@ SITE_DATA.profile = {
     buttonLabel: "Work with me"
   },
 
+  /* ---- compact statistics strip (home page). Values are calculated from your own data:
+          projects = number of files in data/projects, domains = distinct project categories,
+          technologies = number of skills in skills.js, years = since your earliest entry in experience.js.
+          Set `value: "25+"` on any item to override the calculated number. ---- */
+  stats: [
+    { key: "projects",     label: "Projects Delivered",  icon: "folder-kanban" },
+    { key: "domains",      label: "Core Domains",        icon: "layers" },
+    { key: "technologies", label: "Technologies",        icon: "code" },
+    { key: "years",        label: "Years of Experience", icon: "clock" }
+  ],
+
   /* ---- "Why choose me" progress bars ---- */
   performance: {
     title: "Performance Overview",
@@ -95,7 +106,7 @@ SITE_DATA.profile = {
     { label: "LinkedIn",     icon: "linkedin",    url: "https://www.linkedin.com/in/bineesh627" },
     { label: "Hugging Face", icon: "huggingface", url: "https://huggingface.co/bineesh627" },
     { label: "Twitter",      icon: "twitter",     url: "https://twitter.com/bineesh627" },
-    { label: "Instagram",    icon: "instagram",   url: "https://www.instagram.com/dream_boy_.627" },
+    { label: "Instagram",    icon: "instagram",   url: "https://www.instagram.com/bineesh_s" },
     { label: "WhatsApp",     icon: "whatsapp",    url: "https://wa.me/+919567314355" },
     { label: "Email",        icon: "mail",        url: "mailto:sbineesh172@gmail.com" }
   ],

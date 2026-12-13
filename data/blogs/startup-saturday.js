@@ -7,7 +7,7 @@ SITE_DATA.blogsData.push({
   excerpt: "How a single afternoon of networking and mentorship at Startup Saturday became the catalyst to accelerate Ettack, our real-world AI initiative.",
   content: `
 <h1>My Journey at Startup Saturday: Mentorship, Networking, and the Spark for Ettack</h1>
-<p>As the founder of Fusintech, I am always seeking opportunities to connect with the local startup ecosystem, exchange ideas, and discover new perspectives. Attending the recent <strong>Startup Saturday (SS3 – Malappuram)</strong> event, held at <strong>CPA College, Malappuram</strong> on <strong>December 27, 2025</strong>, was a defining moment for both my personal entrepreneurial journey and the development of our next big initiative.</p>
+<p>As a tech entrepreneur, I am always seeking opportunities to connect with the local startup ecosystem, exchange ideas, and discover new perspectives. Attending the recent <strong>Startup Saturday (SS3 – Malappuram)</strong> event, held at <strong>CPA College, Malappuram</strong> on <strong>December 27, 2025</strong>, was a defining moment for both my personal entrepreneurial journey and the development of our next big initiative.</p>
 <div class="instagram-embed-container my-4 d-flex justify-content-center" style="width:100%;overflow:hidden"><div style="max-width:540px;width:100%"><iframe src="https://www.instagram.com/reel/DUqAA6CkScK/embed" width="100%" height="320px" frameBorder="0" scrolling="no" allowtransparency="true"></iframe>
 </div>
 </div>

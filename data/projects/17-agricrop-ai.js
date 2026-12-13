@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 17,
   slug: "agricrop-ai",
+  category: "AI Automation",
+  industry: "Agriculture",
+  challenge: "Choosing the wrong crop wastes a season's money and effort. The right choice depends on soil nutrients, acidity and local weather, which are hard to weigh by eye. Farmers and advisors needed a data-based recommendation and clear guidance for growing the chosen crop.",
+  solution: "I built AgriCrop AI with Python and Django and a Scikit-Learn model. Users enter nitrogen, phosphorus, potassium, pH, temperature, humidity and rainfall, and the model suggests the most suitable crop. A crop library explains ideal conditions, fertiliser dosing, water needs and harvesting periods. Logged-in users keep a prediction history, and farmers and administrators have separate roles.",
+  features: [
+      "<strong>AI Crop Recommendation:</strong> Predicts the best crop from soil and climate inputs.",
+      "<strong>Soil and Weather Inputs:</strong> Nitrogen, phosphorus, potassium, pH, temperature, humidity and rainfall.",
+      "<strong>Crop Library:</strong> Growing conditions, fertiliser split dosing, water needs and harvest periods.",
+      "<strong>Crop Categories:</strong> Cereals, pulses, fruits and commercial crops.",
+      "<strong>Prediction History:</strong> Saved recommendations and test records for each user.",
+      "<strong>User Roles:</strong> Separate profiles for farmers and administrators.",
+      "<strong>Database Seeding:</strong> A script that loads standard crop profiles.",
+      "<strong>Feedback and Support:</strong> In-app messages to contact admins or ask for guidance."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "AgriCrop AI — Smart Crop Recommendation & Analytics",
   description: "A Django and scikit-learn web app that recommends the best crop from soil nutrients (N, P, K, pH) and climate (temperature, humidity, rainfall), with a crop library, prediction history and farmer/admin roles.",
   image: "assets/img/projects/new/cover-agricrop.webp",

@@ -3,6 +3,23 @@
 SITE_DATA.projectsData.push({
   id: 5,
   slug: "vehicle-rental-service",
+  category: "SaaS",
+  industry: "Transport",
+  challenge: "Running a vehicle rental business means taking many bookings at the same time without ever promising the same vehicle twice. Availability has to stay correct across the mobile app, the admin dashboard and the shop's staff. On top of that, different people need different access, prices change with hours, days and delivery, and unverified customers should not be able to book.",
+  solution: "I built a fleet management platform with an Expo (React Native) mobile app and a Django REST backend. Before a booking is saved, the system checks the dates for overlaps, so double-booking is blocked. A signal updates vehicle availability as bookings move from upcoming to active to completed. Roles for admin, owner, staff and user control access, and customers must pass KYC verification before booking.",
+  features: [
+      "<strong>Double-Booking Protection:</strong> Overlapping reservations are rejected before a booking is saved.",
+      "<strong>Live Availability:</strong> Vehicle status updates automatically as a booking progresses.",
+      "<strong>Hourly and Daily Rentals:</strong> Flexible booking models with automatic price calculation.",
+      "<strong>Dynamic Billing:</strong> Base price, delivery fee and service fee added into a clear total.",
+      "<strong>Role-Based Access:</strong> Separate access for Admin, Owner, Staff and customers.",
+      "<strong>KYC Verification:</strong> Document checks before a customer can book.",
+      "<strong>Staff Task Management:</strong> Pickup and delivery tasks assigned to staff and tracked to completion.",
+      "<strong>Notifications:</strong> Booking, payment and alert messages inside the mobile app.",
+      "<strong>Chat, Reviews and Complaints:</strong> Customer chat with shops, ratings, and complaint handling.",
+      "<strong>Payment Methods and Admin Dashboard:</strong> Card, UPI and wallet options, plus a dashboard for fleet oversight."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Vehicle Rental Service — Fleet Booking & Management Platform",
   description: "An enterprise fleet management mobile application and Django API supporting multi-tier roles, concurrency booking locks, dynamic pricing, and KYC validation.",
   image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",

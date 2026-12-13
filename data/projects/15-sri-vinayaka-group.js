@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 15,
   slug: "sri-vinayaka-group",
+  category: "Websites",
+  industry: "Transport",
+  challenge: "Sri Vinayaka Group runs three businesses: sleeper buses, logistics and tours. Customers needed to find schedules, boarding points and booking details fast, often on slow mobile networks. The three services also had to feel like one trusted brand and be easy for search engines and AI tools to understand.",
+  solution: "I built a lightweight multi-page static website with shared navbar and footer components. Each service has its own page with the practical details customers need, plus About, Contact and a custom 404 page. A service worker and optimised WebP images keep it fast, and SEO metadata, a sitemap, robots and llms files help search and AI discovery.",
+  features: [
+      "<strong>Sleeper Bus Page:</strong> Schedules and boarding points in one place.",
+      "<strong>Logistics Page:</strong> Booking cut-off times and hub information.",
+      "<strong>Tours Page:</strong> Trip details with photo galleries.",
+      "<strong>Shared Components:</strong> One navbar and footer reused across every page.",
+      "<strong>About and Contact:</strong> Company information and clear ways to get in touch.",
+      "<strong>Custom 404 Page:</strong> A friendly page for broken links.",
+      "<strong>Fast Loading:</strong> Service worker and optimised WebP images.",
+      "<strong>Search and AI Discovery:</strong> SEO metadata, sitemap, robots.txt and llms.txt.",
+      "<strong>Security Headers:</strong> A headers file for safer delivery."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "Sri Vinayaka Group — Sleeper Bus, Logistics & Tours Website",
   description: "A multi-page, SEO- and AI-search-optimised website for Sri Vinayaka Group covering Bangalore–Coorg AC sleeper buses, overnight parcel logistics and tour packages, built with HTML, CSS and JavaScript.",
   image: "assets/img/projects/new/srivinayaka-bus-front.webp",

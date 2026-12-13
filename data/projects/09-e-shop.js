@@ -3,6 +3,22 @@
 SITE_DATA.projectsData.push({
   id: 9,
   slug: "e-shop",
+  category: "Websites",
+  industry: "Retail",
+  challenge: "Many small shops want an online store that is simple to run and works even without a browser-based setup. A normal website needs hosting and a browser, while store owners often want something that behaves like a regular Windows program they can open with a double click.",
+  solution: "I built an e-commerce platform with Django 5.2 and packaged it as a standalone Windows desktop application. PyQt5 with WebEngine opens the shop in its own window, and PyInstaller bundles everything into a single executable with the SQLite database inside. A splash screen shows while Django starts, so the user needs no setup.",
+  features: [
+      "<strong>Product Catalogue:</strong> Browse items by category such as clothing, mobiles and vegetables.",
+      "<strong>User Authentication:</strong> Secure sign-up and login.",
+      "<strong>Shopping Cart:</strong> Add and remove items, change quantities and see live totals.",
+      "<strong>Order Management:</strong> Place orders and track their status as Pending or Completed.",
+      "<strong>Admin Tools:</strong> Manage products, categories, customers and orders from the Django admin.",
+      "<strong>Responsive UI:</strong> A clean Bootstrap 5 layout.",
+      "<strong>Native Desktop Window:</strong> The shop runs inside a PyQt5 window, with no browser needed.",
+      "<strong>Splash Screen:</strong> A loading screen while the server starts.",
+      "<strong>One-Click Executable:</strong> A packaged .exe with the database bundled inside."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "E-Shop — Optimized E-Commerce Storefront",
   description: "An interactive, fully functional e-commerce storefront with cart logic, search autocompletion, checkout modals, and responsive layout rows.",
   image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&q=80&w=800",

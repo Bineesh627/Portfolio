@@ -1,9 +1,9 @@
 # Bineesh S
 
-Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI Expert, Python Developer, and Cybersecurity professional. Founder & CEO of Fusintech, Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval.
+Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI Expert, Python Developer, and Cybersecurity professional. Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval.
 
 ## About
-* **Bio**: Founder & CEO of Fusintech, Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Aspiring Full-Stack Developer specializing in Industry 4.0 technologies (AI, Full Stack, Cybersecurity). Proactive, self-taught, and passionate about creating modern, robust applications, designing intelligent platforms, and solving complex technical challenges.
+* **Bio**: Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Aspiring Full-Stack Developer specializing in Industry 4.0 technologies (AI, Full Stack, Cybersecurity). Proactive, self-taught, and passionate about creating modern, robust applications, designing intelligent platforms, and solving complex technical challenges.
 * **Location**: Alappuzha, Kerala, India
 * **Resume/Portfolio**: https://bineeshs.vercel.app/
 * **Email**: sbineesh172@gmail.com
@@ -12,7 +12,7 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * **GitHub**: https://github.com/Bineesh627
 * **Hugging Face**: https://huggingface.co/bineesh627
 * **Twitter/X**: https://twitter.com/bineesh627
-* **Instagram**: https://www.instagram.com/dream_boy_.627
+* **Instagram**: https://www.instagram.com/bineesh_s
 * **WhatsApp**: https://wa.me/+919567314355
 
 ---
@@ -69,13 +69,6 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * **Description**: Working in a part-time remote video editing role, integrating advanced image generation to create video components, designing seamless image-fade animations, and leveraging AI video generation models to build engaging video content.
 * **Website**: https://www.pydart.in/
 * **LinkedIn**: https://in.linkedin.com/company/pydart-intelli-corp
-
-### Founder & CEO (Full-time, Remote)
-* **Company**: Fusintech [EdTech Platform] (December 2025 - Present)
-* **Location**: Alappuzha, Kerala, India
-* **Description**: Founded fusintech, an innovative EdTech platform leveraging AI for personalized learning experiences.
-* **Website**: https://www.fusintech.com
-* **LinkedIn**: https://in.linkedin.com/company/fusintech
 
 ### Cyber Security • Intern (Internship, Remote)
 * **Company**: RedTeam Hacker Academy (October 2024 - November 2024)

@@ -3,6 +3,21 @@
 SITE_DATA.projectsData.push({
   id: 10,
   slug: "corepro-sales-hub",
+  category: "CRM",
+  industry: "Sales",
+  challenge: "At Corepro Techno LLP the sales team's leads, follow-ups and monthly targets were kept in separate places. Managers had no real-time view of who was on track, executives had no single list of their assigned leads, and target progress was added up by hand at month end.",
+  solution: "I built an internal Sales CRM with TanStack Start, React 19 and Firebase Firestore. It gives three kinds of users, Admin, Sales Manager and Sales Executive, their own views of the same data. Leads move through pipeline stages, and monthly targets update automatically as leads are won, so everyone sees progress without manual counting.",
+  features: [
+      "<strong>Three-Level Access:</strong> Admin, Sales Manager and Sales Executive roles with separate permissions.",
+      "<strong>Lead Management:</strong> Create, assign and update leads with clear pipeline stages.",
+      "<strong>CSV and Excel Import:</strong> Bring in existing lead lists in bulk.",
+      "<strong>Follow-Up Tracking:</strong> Keep the next action for each lead visible.",
+      "<strong>Automatic Monthly Targets:</strong> Progress updates itself as leads are marked won.",
+      "<strong>Team Dashboard:</strong> Pipeline and conversion charts for managers.",
+      "<strong>Team Module:</strong> Manage users and roles from inside the app.",
+      "<strong>Clear Data Tables:</strong> Sortable tables with coloured status badges."
+  ],
+  /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "CorePro Sales Hub — Sales CRM Platform",
   description: "A role-based sales CRM for CorePro Techno: lead management with CSV/Excel import, monthly target tracking for sales executives, and a live team dashboard for managers and admins.",
   image: "assets/img/projects/new/cover-salescrm.webp",

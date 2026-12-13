@@ -1,30 +1,102 @@
-/* projects.js — projects listing (/projects) */
+/* projects.js — Project Library (/projects): search, category pills, Load More */
 (function () {
   'use strict';
   var S = window.Site, D = S.data, ic = S.ic, esc = S.esc;
 
+  var PAGE = 9;
+  var FALLBACK = 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800';
+  /* Pill order. Only categories that have at least one project are shown. Edit freely. */
+  var CATEGORY_ORDER = ['Websites', 'ERP', 'CRM', 'AI Automation', 'SaaS', 'Security'];
+
+  function uniq(list) { return list.filter(function (v, i) { return v && list.indexOf(v) === i; }); }
+
   function render() {
     S.setMetadata(D.pagesMetadata.projects);
-    var cards = D.projectsData.map(function (p) {
-      var tags = p.tags.slice(0, 5).map(function (t) { return '<span class="chip">' + esc(t) + '</span>'; }).join('');
-      var extra = p.tags.length > 5 ? '<span class="chip primary">+' + (p.tags.length - 5) + '</span>' : '';
-      return '<div class="col-md-6 col-lg-4"><a href="/project?slug=' + p.slug + '" class="card-x hoverable project-card text-decoration-none">' +
-        '<div class="project-thumb"><img src="' + p.image + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.src=\'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800\'"></div>' +
-        '<div class="project-body"><div class="tag-row">' + tags + extra + '</div>' +
-          '<h3>' + esc(p.title) + '</h3><p>' + esc(p.description) + '</p>' +
-          '<span class="project-more">View case study ' + ic('arrow-right', 16) + '</span></div>' +
-      '</a></div>';
-    }).join('');
+    var all = D.projectsData;
+
+    var cats = uniq(all.map(function (p) { return p.category; }));
+    cats.sort(function (a, b) {
+      var i = CATEGORY_ORDER.indexOf(a), j = CATEGORY_ORDER.indexOf(b);
+      return (i < 0 ? 99 : i) - (j < 0 ? 99 : j);
+    });
+    var st = { q: '', cat: 'All', shown: PAGE };
+
+    function pill(label, value, count) {
+      return '<button type="button" class="lib-pill" data-cat="' + esc(value) + '" aria-pressed="false">' +
+        esc(label) + ' <span>(' + count + ')</span></button>';
+    }
+    function count(cat) { return cat === 'All' ? all.length : all.filter(function (p) { return p.category === cat; }).length; }
 
     document.getElementById('app').innerHTML =
-      '<section class="section page-top"><div class="container">' +
-        '<div class="section-head"><span class="eyebrow">Portfolio</span>' +
-        '<h1 class="section-title">Product &amp; Software Projects</h1>' +
-        '<p class="section-sub">A curated catalog of my technical releases and business projects</p></div>' +
-        '<div class="row g-4">' + cards + '</div>' +
-        '<div class="text-center mt-5"><a class="btn-ghost" target="_blank" rel="noopener noreferrer" href="https://github.com/Bineesh627">' + ic('github', 18) + ' More on GitHub</a></div>' +
+      '<section class="section page-top lib"><div class="container">' +
+        '<nav class="lib-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Projects</span></nav>' +
+        '<h1 class="lib-title">Project Library</h1>' +
+        '<p class="lib-sub">Explore my work across different domains, industries, and technologies.</p>' +
+        '<label class="lib-search">' + ic('search', 22) +
+          '<span class="visually-hidden">Search projects</span>' +
+          '<input id="lib-q" type="search" autocomplete="off" placeholder="Search projects (e.g., ERP, CRM, Logistics...)">' +
+          '<span class="lib-kbd" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span>' +
+        '</label>' +
+        '<div class="lib-pills" id="lib-pills">' +
+          pill('All Projects', 'All', count('All')) +
+          cats.map(function (c) { return pill(c, c, count(c)); }).join('') +
+        '</div>' +
+        '<div class="lib-grid" id="lib-grid"></div>' +
+        '<div class="lib-empty" id="lib-empty" hidden>No projects match your filters. Try a different search.</div>' +
+        '<div class="lib-foot"><span id="lib-count"></span><button type="button" class="lib-more" id="lib-more">Load More</button></div>' +
       '</div></section>';
-    S.refreshIcons();
+
+    function card(p) {
+      var tags = p.tags.slice(0, 3).map(function (t) { return '<span class="lib-tag">' + esc(t) + '</span>'; }).join('');
+      var extra = p.tags.length > 3 ? '<span class="lib-tag more">+' + (p.tags.length - 3) + '</span>' : '';
+      return '<a href="/project?slug=' + p.slug + '" class="lib-card">' +
+        '<div class="lib-thumb"><img src="' + p.image + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + FALLBACK + '\'">' +
+          '<span class="lib-badge">' + esc(p.category || 'Project') + '</span></div>' +
+        '<div class="lib-body">' +
+          '<div class="lib-card-top"><h2>' + esc(p.title) + '</h2><span class="lib-go" aria-hidden="true">' + ic('arrow-up-right', 18) + '</span></div>' +
+          '<p>' + esc(p.description) + '</p>' +
+          '<div class="lib-tags">' + tags + extra + '</div>' +
+        '</div></a>';
+    }
+
+    function matches(p) {
+      if (st.cat !== 'All' && p.category !== st.cat) return false;
+      if (st.q) {
+        var hay = [p.title, p.description, p.category, p.industry, p.tags.join(' ')].join(' ').toLowerCase();
+        return st.q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
+      }
+      return true;
+    }
+
+    function paint() {
+      var list = all.filter(matches);
+      var vis = list.slice(0, st.shown);
+      document.getElementById('lib-grid').innerHTML = vis.map(card).join('');
+      document.getElementById('lib-empty').hidden = list.length > 0;
+      document.getElementById('lib-count').textContent = list.length ? 'Showing ' + vis.length + ' of ' + list.length + ' projects' : '';
+      document.getElementById('lib-more').hidden = vis.length >= list.length;
+      document.querySelectorAll('#lib-pills .lib-pill').forEach(function (b) {
+        var on = b.getAttribute('data-cat') === st.cat;
+        b.classList.toggle('active', on); b.setAttribute('aria-pressed', on);
+      });
+      S.refreshIcons();
+    }
+
+    var q = document.getElementById('lib-q');
+    q.addEventListener('input', function () { st.q = q.value.toLowerCase().trim(); st.shown = PAGE; paint(); });
+    document.getElementById('lib-pills').addEventListener('click', function (e) {
+      var b = e.target.closest('.lib-pill'); if (!b) return;
+      st.cat = b.getAttribute('data-cat'); st.shown = PAGE; paint();
+    });
+    document.getElementById('lib-more').addEventListener('click', function () { st.shown += PAGE; paint(); });
+
+    function onKey(e) {
+      if ((e.ctrlKey || e.metaKey) && String(e.key).toLowerCase() === 'k') { e.preventDefault(); q.focus(); q.select(); }
+    }
+    window.addEventListener('keydown', onKey);
+    S.cleanup(function () { window.removeEventListener('keydown', onKey); });
+
+    paint();
   }
 
   S.page('projects', render);
