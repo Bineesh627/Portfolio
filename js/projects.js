@@ -46,10 +46,10 @@
         '<div class="lib-foot"><span id="lib-count"></span><button type="button" class="lib-more" id="lib-more">Load More</button></div>' +
       '</div></section>';
 
-    function card(p) {
+    function card(p, hid) {
       var tags = p.tags.slice(0, 3).map(function (t) { return '<span class="lib-tag">' + esc(t) + '</span>'; }).join('');
       var extra = p.tags.length > 3 ? '<span class="lib-tag more">+' + (p.tags.length - 3) + '</span>' : '';
-      return '<a href="/project?slug=' + p.slug + '" class="lib-card">' +
+      return '<a href="/project?slug=' + p.slug + '" class="lib-card"' + (hid ? ' hidden' : '') + '>' +
         '<div class="lib-thumb"><img src="' + p.image + '" alt="' + esc(p.title) + '" loading="lazy" onerror="this.onerror=null;this.src=\'' + FALLBACK + '\'">' +
           '<span class="lib-badge">' + esc(p.category || 'Project') + '</span></div>' +
         '<div class="lib-body">' +
@@ -71,7 +71,8 @@
     function paint() {
       var list = all.filter(matches);
       var vis = list.slice(0, st.shown);
-      document.getElementById('lib-grid').innerHTML = vis.map(card).join('');
+      /* every match stays in the HTML (crawlers); cards past the page size are just hidden */
+      document.getElementById('lib-grid').innerHTML = list.map(function (p, i) { return card(p, i >= st.shown); }).join('');
       document.getElementById('lib-empty').hidden = list.length > 0;
       document.getElementById('lib-count').textContent = list.length ? 'Showing ' + vis.length + ' of ' + list.length + ' projects' : '';
       document.getElementById('lib-more').hidden = vis.length >= list.length;

@@ -78,6 +78,39 @@
         {
           "type": "query",
           "key": "slug",
+          "value": "rakhi-raj-portfolio"
+        }
+      ],
+      "destination": "/_prerendered/project/rakhi-raj-portfolio.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "nahila-portfolio"
+        }
+      ],
+      "destination": "/_prerendered/project/nahila-portfolio.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "smarttuition"
+        }
+      ],
+      "destination": "/_prerendered/project/smarttuition.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
           "value": "fitaval"
         }
       ],
