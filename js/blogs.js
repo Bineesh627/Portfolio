@@ -65,10 +65,19 @@
         '<div class="row g-4" id="blogs-grid"></div>' +
       '</div></section>';
 
+    /* the filter lives in the address (/blogs?category=...) so a refresh or shared link keeps it */
+    try {
+      var want = (new URLSearchParams(window.location.search).get('category') || '').toLowerCase();
+      cats.forEach(function (c) { if (c.toLowerCase() === want) selected = c; });
+    } catch (e) {}
     var tabs = document.querySelectorAll('.pill-tab');
+    tabs.forEach(function (x) { x.classList.toggle('active', (x.getAttribute('data-cat') || null) === selected); });
     tabs.forEach(function (b) {
       b.addEventListener('click', function () {
         selected = b.getAttribute('data-cat') || null;
+        try {
+          history.replaceState(history.state, '', window.location.pathname + (selected ? '?category=' + encodeURIComponent(selected) : '') + window.location.hash);
+        } catch (e) {}
         tabs.forEach(function (x) { x.classList.toggle('active', x === b); });
         paint();
       });

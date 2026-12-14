@@ -41,12 +41,14 @@ Site-stated performance indicators: Core accuracy rating 100%, Security complian
 - Video Editor & AI Content Creator at Pydart Intelli Corp Pvt Ltd (March 2026 - August 2026), Part-time, Remote, Ernakulam, Kerala, India
 - Cyber Security • Intern at RedTeam Hacker Academy (October 2024 - November 2024), Internship, Remote, Trivandrum, Kerala, India
 
-## All projects (24). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
+## All projects (26). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
 - Nikahcom.in — Matrimonial Advertising & Profile Sharing Website [slug: nikah-com]: A clean, trust-focused website for a matrimonial advertising and profile-sharing service in Kerala, with a transparent four-step process, clear…
+- Fitaval Company Website [slug: fitaval-website]: The marketing website for Fitaval, a fitness community platform, with feature sections, an FAQ, strong SEO and AI discovery files.
+- Fitaval Mobile App — Gym Discovery for iOS and Android [slug: fitaval-app]: The Fitaval member app for Android and iOS, built with Flutter, where people discover gyms, buy memberships, make bookings and track their activity.
 - Rakhi Raj — Developer Portfolio Website [slug: rakhi-raj-portfolio]: A modern, animated dark-theme portfolio I built for a software developer, with a skills showcase, qualifications, interactive bento cards and a…
 - Nahila Nazar — Digital Marketer Portfolio Website [slug: nahila-portfolio]: A premium personal brand website I built for a digital marketer, with an animated hero, expertise and tools sections, an experience timeline,…
 - SmartTuition — Unified School Management Platform [slug: smarttuition]: A full-stack school management platform covering students, teachers, classes, exams, attendance, study materials, announcements and notifications,…
-- Fitaval — Multi-Tenant Fitness Business Platform [slug: fitaval]: A complete fitness-business ecosystem: a member mobile app, a gym management CRM and a super-admin console, giving gym owners, staff, trainers and…
+- Fitaval Gym CRM and Admin Platform [slug: fitaval-gym-crm]: A web platform for gyms: a Gym CRM for owners and staff, plus a super-admin panel for approvals, commissions and withdrawals, built with React, Vite…
 - Gate Hypermarket — Retail Website with Flyers, Stores & Careers [slug: gate-hypermarket]: A full retail website for Gate Hypermarket in Dubai and Ajman: weekly digital flyers, store locator, blog, careers portal with online applications,…
 - CorePro Sales Hub — Sales CRM Platform [slug: corepro-sales-hub]: A role-based sales CRM for CorePro Techno: lead management with CSV/Excel import, monthly target tracking for sales executives, and a live team…
 - UpliXo — Career Readiness & Consulting Platform [slug: uplixo]: A modern marketing and consulting website for UpliXo, a career-guidance partner for students, career returnees and working professionals, featuring…
@@ -64,7 +66,7 @@ Site-stated performance indicators: Core accuracy rating 100%, Security complian
 - MobileInfoga — OSINT Phone Reconnaissance Toolkit [slug: mobileinfoga]: MobileInfoGa is a powerful OSINT tool designed to gather comprehensive details about phone numbers.
 - Selio Marketing Co — High-Conversion Landing Platform [slug: selio-marketing-co]: A freelance web application project built for the Selio Marketing digital agency to display their digital services and handle lead capture.
 - Vehicle Rental Service — Fleet Booking & Management Platform [slug: vehicle-rental-service]: An enterprise fleet management mobile application and Django API supporting multi-tier roles, concurrency booking locks, dynamic pricing, and KYC…
-- EV Stations Locator — Charging Point Finder [slug: ev-stations-locator]: A web utility mapping and locating nearby electric vehicle charging stations, integrating Google Maps API and routing systems.
+- EV Stations Locator — Charging Point Finder [slug: ev-stations-locator]: A SaaS mobile product for finding EV charging points, built with React Native (Expo) and TypeScript on a Django REST API, with station search,…
 - E-Shop — Optimized E-Commerce Storefront [slug: e-shop]: An interactive, fully functional e-commerce storefront with cart logic, search autocompletion, checkout modals, and responsive layout rows.
 
 ## Blog posts (5). Share a post as: https://bineeshs.vercel.app/blog?slug=SLUG . Blog overview: https://bineeshs.vercel.app/blogs
@@ -101,6 +103,19 @@ Summary: A clean, trust-focused website for a matrimonial advertising and profil
 Quick facts: Category: Matrimonial Advertising Website; Region: Malappuram · Kerala; Contact: WhatsApp-first; Frontend: React + TypeScript + Vite
 Case study details: Nikahcom.in: Connecting Families with Respect, Privacy & Trust Nikahcom.in is a matrimonial advertising and profile-sharing service based in Malappuram, Kerala. I built its website to feel minimal, trustworthy and community-focused: a predominantly white, mobile-friendly design that families of every age group can read and act on without friction. The Goal The service is not a broker or matchmaking bureau, and the site had to say so clearly. Visitors needed to understand how profiles are received, prepared and shared, what the service does and does not do, and how to reach the team, all without feeling like they were using a complicated portal. What I Built - Home page with a clear value proposition, a visible "not a broker" notice and highlights on privacy, direct family connection and genuine enquiries. - Four-step "How Our Service Works" flow: profile submission, review and preparation, promotion and sharing, and direct family connection. - Principles and advertising policy sections covering independent verification, no outcome guarantees and how subscription fees work. - Testimonials and FAQ sections that answer common questions about the service, verification, subscriptions and profile removal. - WhatsApp-first contact: join and enquiry buttons throughout the site open WhatsApp with a pre-filled message. - Dedicated pages: About Us, Terms & Policy, Privacy Policy and Contact Us, with a footer linking to profile removal requests and social channels. SEO & Discoverability The site ships with canonical URLs, Open Graph and Twitter metadata, geo tags for Malappuram, Kerala and keyword-focused descriptions for local matrimonial searches. The aim: a respectful, transparent site that explains the service honestly and makes the next step a single tap away. Tech Stack - React with TypeScript, built and bundled with Vite - Tailwind CSS with shadcn/ui-style reusable components - Optimised WebP images and responsive layouts - Deployed on Vercel
 
+## Project: Fitaval Company Website
+Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval-website
+Live website (share only if asked to see it): https://www.fitaval.com/
+Technologies: HTML5, CSS3, JavaScript, SEO
+Summary: The marketing website for Fitaval, a fitness community platform, with feature sections, an FAQ, strong SEO and AI discovery files.
+Case study details: Fitaval Website: Discover Fitness. Connect with Community. The company website for Fitaval, a fitness community platform that helps people find nearby gyms, join events and challenges and track their progress. Tech Stack HTML5, CSS3 and vanilla JavaScript with Google Fonts, plus JSON-LD structured data.
+
+## Project: Fitaval Mobile App — Gym Discovery for iOS and Android
+Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval-app
+Technologies: Flutter, Dart, Django REST Framework, Google Sign-In, Sign in with Apple
+Summary: The Fitaval member app for Android and iOS, built with Flutter, where people discover gyms, buy memberships, make bookings and track their activity.
+Case study details: Fitaval App: Discover Gyms and Train Smarter The Fitaval mobile app is the member-facing part of the Fitaval platform. Built with Flutter, it runs on Android and iOS and connects to the same Django REST backend as the gym CRM. Tech Stack Flutter, Dart, REST over HTTP, secure storage, local notifications, Google Sign-In and Sign in with Apple.
+
 ## Project: Rakhi Raj — Developer Portfolio Website
 Case study page (share this): https://bineeshs.vercel.app/project?slug=rakhi-raj-portfolio
 Live website (share only if asked to see it): https://rakhiraj1904.github.io/
@@ -121,13 +136,12 @@ Technologies: React, Vite, Redux Toolkit, Node.js, Express.js, MongoDB, Mongoose
 Summary: A full-stack school management platform covering students, teachers, classes, exams, attendance, study materials, announcements and notifications, built with React, Node.js, Express and MongoDB.
 Case study details: SmartTuition: Manage Better. Communicate Faster. Teach Smarter. SmartTuition is a unified school management platform built for COREPRO TECHNO. It brings students, teachers, classes, exams, attendance and communication into one system. What I Built - Student, teacher, class, section and subject management with teaching assignments and timetables. - Exams, marks and grades for academic tracking. - Attendance, study materials, announcements and notifications for daily school life. - Secure REST API with JWT authentication, role-based access control and request validation. Tech Stack React 19, Vite, Redux Toolkit and Axios on the frontend; Node.js, Express 5 and Mongoose on MongoDB, organised as MVC with a service layer.
 
-## Project: Fitaval — Multi-Tenant Fitness Business Platform
-Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval
-Live website (share only if asked to see it): https://www.fitaval.com/
-Technologies: Flutter, Dart, React, JavaScript, Mobile App, Web CRM, Multi-Tenant, Role-Based Access
-Summary: A complete fitness-business ecosystem: a member mobile app, a gym management CRM and a super-admin console, giving gym owners, staff, trainers and platform operators one connected system.
-Quick facts: Category: Fitness SaaS Platform; Surfaces: Mobile App · Gym CRM · Super Admin; My Role: Co-founder & CTO; Model: Multi-tenant, role-based
-Case study details: Fitaval: One Platform for the Whole Fitness Business Fitaval is a multi-tenant fitness club management platform I co-founded and lead as CTO . It replaces the patchwork of disconnected tools gyms rely on with a single connected system for owners, staff, trainers, members and the platform team itself. The Problem Gyms typically run member records, attendance, subscriptions, payments, staff schedules and reviews in separate tools. Owners lack a clear picture, front-desk teams repeat work, and onboarding a new gym is slow. Three Connected Surfaces - Member mobile app: onboarding, sign-in, discovery, memberships, profile, notifications and settings, built mobile-first for Android and iOS. - Gym management CRM: dashboard metrics, member and attendance monitoring, plans and pricing, subscriptions, payments and finance views, staff and trainer records, and review management. - Super-admin console: gym registration review and verification, multi-gym oversight, payout and settlement management, and audit and security visibility. A unified sign-in portal routes each person to the right experience for their role. Who It Serves - Gym owners: run the business from one dashboard. - Front-desk staff: check attendance and assist onboarding. - Trainers: manage profiles, schedules and assignments. - Platform administrators: verify gyms and oversee the network. What Makes It Hard Several gyms share one platform, so every role and tenant boundary has to be precise. Subscriptions, wallets, payments and attendance must stay consistent with each other, and the product has to feel simple to a gym owner while carrying a lot of business logic underneath. The goal is not another gym app. It is a business operating system for fitness. My Role As co-founder and CTO I own product architecture, engineering delivery and the technical roadmap across the mobile app and web platforms.
+## Project: Fitaval Gym CRM and Admin Platform
+Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval-gym-crm
+Live website (share only if asked to see it): https://partner.fitaval.com/
+Technologies: React, Vite, Tailwind CSS, Radix UI, JavaScript, Django REST Framework
+Summary: A web platform for gyms: a Gym CRM for owners and staff, plus a super-admin panel for approvals, commissions and withdrawals, built with React, Vite and Tailwind CSS on a Django REST API.
+Case study details: Fitaval Gym CRM: Run the Whole Gym from One Dashboard The Fitaval CRM is the web side of the Fitaval platform I co-founded and lead as CTO. Gym owners and staff manage members, attendance, plans, trainers and finances, while super admins oversee gyms, users, commissions and withdrawals. Tech Stack React 18, Vite, Tailwind CSS and Radix UI, talking to a Django REST Framework API.
 
 ## Project: Gate Hypermarket — Retail Website with Flyers, Stores & Careers
 Case study page (share this): https://bineeshs.vercel.app/project?slug=gate-hypermarket
@@ -275,8 +289,8 @@ Case study details: Vehicle Rental Service: Fleet Management Platform An enterpr
 ## Project: EV Stations Locator — Charging Point Finder
 Case study page (share this): https://bineeshs.vercel.app/project?slug=ev-stations-locator
 Source repository: https://github.com/Bineesh627/ev-stations-locator
-Technologies: HTML, CSS, Javascript
-Summary: A web utility mapping and locating nearby electric vehicle charging stations, integrating Google Maps API and routing systems.
+Technologies: React Native, Expo, TypeScript, Django, Django REST Framework
+Summary: A SaaS mobile product for finding EV charging points, built with React Native (Expo) and TypeScript on a Django REST API, with station search, charger types, amenities, hours and live status.
 Quick facts: CLASSIFICATION: MAPPING_UTILITY; API_INTEGRATION: Google Maps directions; GEOLOCATION: Live HTML5 Client
 Case study details: EV Stations Locator: Charging Point Map Guide A real-time mapping workspace built to reduce range anxiety for EV drivers. Incorporates current coordinates to locate charging outlets, filter by plug categories, and build map route steps. The Challenge Public charging infrastructure coordinates change frequently, and drivers require filtered views based on connector formats and station availability. The Solution Integrated Google Maps API with responsive location triggers that fetch nearby markers, display distance profiles, and offer direct driving instructions. Key Technical Components - Map interface: Responsive coordinate tracking using Google Maps directions layers. - Hardware filters: Real-time plugin categorization based on connector variables (CCS, CHAdeMO, Type 2). - Geolocation lookup: Instantly pinpoints current client coordinates for quick distance sorting. "Integrating responsive plug hardware sorting filters cut charger navigation lookup steps down to a single button press."
 

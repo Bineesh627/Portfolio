@@ -91,11 +91,11 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * **GitHub**: https://github.com/happyweddingofficial/community-connect-hub
 * **Case Study**: https://bineeshs.vercel.app/project?slug=nikah-com
 
-### Fitaval — Multi-Tenant Fitness Business Platform (ID: 19)
-* **Description**: A complete fitness-business ecosystem: a member mobile app, a gym management CRM and a super-admin console, giving gym owners, staff, trainers and platform operators one connected system.
-* **Tech**: Flutter, Dart, React, JavaScript, Mobile App, Web CRM, Multi-Tenant, Role-Based Access
-* **Live**: https://www.fitaval.com/
-* **Case Study**: https://bineeshs.vercel.app/project?slug=fitaval
+### Fitaval Gym CRM and Admin Platform (ID: 19)
+* **Description**: A web platform for gyms: a Gym CRM for owners and staff plus a super-admin panel, built with React, Vite and Tailwind CSS on a Django REST API.
+* **Tech**: React, Vite, Tailwind CSS, Radix UI, JavaScript, Django REST Framework
+* **Live**: https://partner.fitaval.com/
+* **Case Study**: https://bineeshs.vercel.app/project?slug=fitaval-gym-crm
 
 ### Gate Hypermarket — Retail Website with Flyers, Stores & Careers (ID: 20)
 * **Description**: A full retail website for Gate Hypermarket in Dubai and Ajman: weekly digital flyers, store locator, blog, careers portal with online applications, and an admin panel to manage all content and SEO without code.
@@ -322,7 +322,12 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 
 ### Project Case Studies
 * [Nikahcom.in — Matrimonial Advertising & Profile Sharing Website](https://bineeshs.vercel.app/project?slug=nikah-com)
-* [Fitaval — Multi-Tenant Fitness Business Platform](https://bineeshs.vercel.app/project?slug=fitaval)
+* [Fitaval Gym CRM and Admin Platform](https://bineeshs.vercel.app/project?slug=fitaval-gym-crm)
+* [SmartTuition — Unified School Management Platform](https://bineeshs.vercel.app/project?slug=smarttuition)
+* [Nahila Nazar — Digital Marketer Portfolio Website](https://bineeshs.vercel.app/project?slug=nahila-portfolio)
+* [Rakhi Raj — Developer Portfolio Website](https://bineeshs.vercel.app/project?slug=rakhi-raj-portfolio)
+* [Fitaval Mobile App — Gym Discovery for iOS and Android](https://bineeshs.vercel.app/project?slug=fitaval-app)
+* [Fitaval Company Website](https://bineeshs.vercel.app/project?slug=fitaval-website)
 * [Gate Hypermarket — Retail Website with Flyers, Stores & Careers](https://bineeshs.vercel.app/project?slug=gate-hypermarket)
 * [CorePro Sales Hub — Sales CRM Platform](https://bineeshs.vercel.app/project?slug=corepro-sales-hub)
 * [UpliXo — Career Readiness & Consulting Platform](https://bineeshs.vercel.app/project?slug=uplixo)
@@ -349,3 +354,32 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * [Reflections on Startup Saturday: Networking, Mentorship, and Ettack AI](https://bineeshs.vercel.app/blog?slug=startup-saturday)
 * [Honored with Dr. C.V. Raman Foundation Award](https://bineeshs.vercel.app/blog?slug=dr-cv-raman-award)
 * [A Milestone in My Karate Journey: Achieving Sho Dan Black Belt](https://bineeshs.vercel.app/blog?slug=karate-blackbelt-milestone)
+
+### SmartTuition — Unified School Management Platform (ID: 22)
+* **Description**: A full-stack school management platform covering students, teachers, classes, exams, attendance, study materials and announcements.
+* **Tech**: React, Vite, Redux Toolkit, Node.js, Express.js, MongoDB, Mongoose
+* **Case Study**: https://bineeshs.vercel.app/project?slug=smarttuition
+
+### Nahila Nazar — Digital Marketer Portfolio Website (ID: 23)
+* **Description**: A premium personal brand website built for a digital marketer.
+* **Tech**: HTML5, CSS3, JavaScript, Bootstrap, GSAP, SEO
+* **Live**: https://nahilanazar.vercel.app/
+* **Case Study**: https://bineeshs.vercel.app/project?slug=nahila-portfolio
+
+### Rakhi Raj — Developer Portfolio Website (ID: 24)
+* **Description**: A modern animated portfolio built for a software developer.
+* **Tech**: React, Vite, Tailwind CSS, Framer Motion, GSAP
+* **Live**: https://rakhiraj1904.github.io/
+* **Case Study**: https://bineeshs.vercel.app/project?slug=rakhi-raj-portfolio
+
+### Fitaval Mobile App — Gym Discovery for iOS and Android (ID: 25)
+* **Description**: The Fitaval member app for Android and iOS, built with Flutter.
+* **Tech**: Flutter, Dart, Django REST Framework, Google Sign-In, Sign in with Apple
+* **Case Study**: https://bineeshs.vercel.app/project?slug=fitaval-app
+
+### Fitaval Company Website (ID: 26)
+* **Description**: The marketing website for Fitaval, a fitness community platform.
+* **Tech**: HTML5, CSS3, JavaScript, SEO
+* **Live**: https://www.fitaval.com/
+* **Case Study**: https://bineeshs.vercel.app/project?slug=fitaval-website
+

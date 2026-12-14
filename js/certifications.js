@@ -152,6 +152,11 @@
 
   function render() {
     selected = 'all';
+    /* the filter lives in the address (/certifications?category=backend) so a refresh or shared link keeps it */
+    try {
+      var want = (new URLSearchParams(window.location.search).get('category') || '').toLowerCase();
+      FILTERS.forEach(function (f) { if (f.key.toLowerCase() === want) selected = f.key; });
+    } catch (e) {}
     S.setMetadata(D.pagesMetadata.certifications);
     document.getElementById('app').innerHTML =
       '<section class="section page-top"><div class="container">' +
@@ -168,6 +173,9 @@
     tabs.forEach(function (b) {
       b.addEventListener('click', function () {
         selected = b.getAttribute('data-key');
+        try {
+          history.replaceState(history.state, '', window.location.pathname + (selected === 'all' ? '' : '?category=' + encodeURIComponent(selected)) + window.location.hash);
+        } catch (e) {}
         tabs.forEach(function (x) { x.classList.toggle('active', x === b); });
         paintGrid();
       });

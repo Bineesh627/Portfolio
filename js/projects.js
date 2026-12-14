@@ -20,6 +20,22 @@
       return (i < 0 ? 99 : i) - (j < 0 ? 99 : j);
     });
     var st = { q: '', cat: 'All', shown: PAGE };
+    /* the filter lives in the address (/projects?category=CRM&q=ai) so a refresh or a shared link keeps it */
+    try {
+      var sp = new URLSearchParams(window.location.search);
+      var wantCat = (sp.get('category') || '').toLowerCase();
+      cats.forEach(function (c) { if (c.toLowerCase() === wantCat) st.cat = c; });
+      st.q = (sp.get('q') || '').toLowerCase().trim();
+    } catch (e) {}
+    function syncUrl() {
+      try {
+        var sp2 = new URLSearchParams();
+        if (st.cat !== 'All') sp2.set('category', st.cat);
+        if (st.q) sp2.set('q', st.q);
+        var qs = sp2.toString();
+        history.replaceState(history.state, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
+      } catch (e) {}
+    }
 
     function pill(label, value, count) {
       return '<button type="button" class="lib-pill" data-cat="' + esc(value) + '" aria-pressed="false">' +
@@ -84,10 +100,11 @@
     }
 
     var q = document.getElementById('lib-q');
-    q.addEventListener('input', function () { st.q = q.value.toLowerCase().trim(); st.shown = PAGE; paint(); });
+    q.value = st.q;
+    q.addEventListener('input', function () { st.q = q.value.toLowerCase().trim(); st.shown = PAGE; syncUrl(); paint(); });
     document.getElementById('lib-pills').addEventListener('click', function (e) {
       var b = e.target.closest('.lib-pill'); if (!b) return;
-      st.cat = b.getAttribute('data-cat'); st.shown = PAGE; paint();
+      st.cat = b.getAttribute('data-cat'); st.shown = PAGE; syncUrl(); paint();
     });
     document.getElementById('lib-more').addEventListener('click', function () { st.shown += PAGE; paint(); });
 

@@ -3,7 +3,7 @@
 SITE_DATA.projectsData.push({
   id: 6,
   slug: "ev-stations-locator",
-  category: "Websites",
+  category: "SaaS",
   industry: "Transport",
   challenge: "Electric vehicle drivers need to find a charger quickly, and they also need the right one. Charger types and power levels differ, prices differ, and a station is useless if it is closed or busy. Information about stations, service centres and showrooms was not available in one simple mobile app.",
   solution: "I built the EV Stations Locator as a Django REST API with an Expo (React Native) TypeScript app. The backend stores stations with their address and map coordinates, operator, opening hours and status, along with the charger types and amenities each station offers. The mobile app lets drivers browse and search stations, and there are separate areas for service centres and showrooms plus an admin panel.",
@@ -20,9 +20,9 @@ SITE_DATA.projectsData.push({
   ],
   /* optional: duration: "4 Months", results: [{ value: "70%", label: "Operational Efficiency" }] */
   title: "EV Stations Locator — Charging Point Finder",
-  description: "A web utility mapping and locating nearby electric vehicle charging stations, integrating Google Maps API and routing systems.",
+  description: "A SaaS mobile product for finding EV charging points, built with React Native (Expo) and TypeScript on a Django REST API, with station search, charger types, amenities, hours and live status.",
   image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800",
-  tags: ["HTML", "CSS", "Javascript"],
+  tags: ["React Native", "Expo", "TypeScript", "Django", "Django REST Framework"],
   githubUrl: "https://github.com/Bineesh627/ev-stations-locator",
   caseStudyContent: `
 <h1>EV Stations Locator: Charging Point Map Guide</h1>

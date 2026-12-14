@@ -78,6 +78,28 @@
         {
           "type": "query",
           "key": "slug",
+          "value": "fitaval-website"
+        }
+      ],
+      "destination": "/_prerendered/project/fitaval-website.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "fitaval-app"
+        }
+      ],
+      "destination": "/_prerendered/project/fitaval-app.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
           "value": "rakhi-raj-portfolio"
         }
       ],
@@ -111,10 +133,10 @@
         {
           "type": "query",
           "key": "slug",
-          "value": "fitaval"
+          "value": "fitaval-gym-crm"
         }
       ],
-      "destination": "/_prerendered/project/fitaval.html"
+      "destination": "/_prerendered/project/fitaval-gym-crm.html"
     },
     {
       "source": "/project",
