@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 7,
   slug: "truthguard",
   category: "AI Automation",
+  categories: ["AI Automation", "Web Applications"],
   industry: "Media",
   challenge: "False news spreads faster than anyone can check it by hand. People needed a quick way to test a piece of text or a link and see how likely it is to be fake. The tool also had to learn from real users, because no model is perfect and corrections from the community make it better over time.",
   solution: "I built TruthGuard with Django 4.2 and a TensorFlow and Keras LSTM neural network. A user pastes text or a URL and gets an instant prediction. Users can vote on results and submit corrections, and admins review those corrections. The platform includes user accounts and profile management, a prediction history, and an admin dashboard to track activity and manage the system.",

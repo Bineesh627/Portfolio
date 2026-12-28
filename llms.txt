@@ -321,6 +321,11 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * [Sitemap](https://bineeshs.vercel.app/sitemap.xml)
 
 ### Project Case Studies
+* [Frontier Client Careers CRM: An All-in-One Visa Consultancy Management System](https://bineeshs.vercel.app/project?slug=frontier-client-careers-crm)
+* [Aptdeal — Rental Website & Team App](https://bineeshs.vercel.app/project?slug=aptdeal)
+* [Core Field CRM: Field Service Management Platform](https://bineeshs.vercel.app/project?slug=core-field-crm)
+* [Outreach — Email Outreach & Lead Management Platform](https://bineeshs.vercel.app/project?slug=outreach)
+* [Conversa AI — WhatsApp Sales and Support Platform with an AI Assistant](https://bineeshs.vercel.app/project?slug=conversa-ai)
 * [Nikahcom.in — Matrimonial Advertising & Profile Sharing Website](https://bineeshs.vercel.app/project?slug=nikah-com)
 * [Fitaval Gym CRM and Admin Platform](https://bineeshs.vercel.app/project?slug=fitaval-gym-crm)
 * [SmartTuition — Unified School Management Platform](https://bineeshs.vercel.app/project?slug=smarttuition)
@@ -383,3 +388,27 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * **Live**: https://www.fitaval.com/
 * **Case Study**: https://bineeshs.vercel.app/project?slug=fitaval-website
 
+### Conversa AI — WhatsApp Sales and Support Platform with an AI Assistant (ID: 27)
+* **Description**: A self-contained platform for running WhatsApp conversations, leads, campaigns and automations, with an AI assistant that answers from the business's own knowledge. Pre-launch.
+* **Tech**: Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS, Docker
+* **Case Study**: https://bineeshs.vercel.app/project?slug=conversa-ai
+
+### Outreach — Email Outreach & Lead Management Platform (ID: 28)
+* **Description**: A web app for personalised email outreach, with lead management, paced campaigns, automatic follow-ups, a reply inbox and PDF quotations. In development.
+* **Tech**: Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, Supabase, Claude API
+* **Case Study**: https://bineeshs.vercel.app/project?slug=outreach
+
+### Core Field CRM: Field Service Management Platform (ID: 29)
+* **Description**: A multi-tenant field service platform covering leads, jobs, scheduling, offline field work, customer approvals and invoicing, in English and Arabic. In development.
+* **Tech**: React, TypeScript, Vite, NestJS, PostgreSQL, Redis, BullMQ, Docker, WhatsApp Cloud API, Claude API
+* **Case Study**: https://bineeshs.vercel.app/project?slug=core-field-crm
+
+### Aptdeal — Rental Website & Team App (ID: 30)
+* **Description**: A rental website and team app for Kozhikode, Kerala, with checked listings, guided visits and separate screens for every role. In development.
+* **Tech**: Next.js, React, TypeScript, Python, Django, Django REST Framework, PostgreSQL, Docker
+* **Case Study**: https://bineeshs.vercel.app/project?slug=aptdeal
+
+### Frontier Client Careers CRM: An All-in-One Visa Consultancy Management System (ID: 31)
+* **Description**: A custom CRM for visa consultancy businesses: lead management, sales pipeline, visa documents, payments, invoicing, WhatsApp and email. Developed and deployment-ready.
+* **Tech**: Node.js, Express 5, SQLite, HTML5, CSS3, JavaScript, Meta Graph API, WhatsApp Cloud API, Nodemailer, IMAPFlow, Multer
+* **Case Study**: https://bineeshs.vercel.app/project?slug=frontier-client-careers-crm

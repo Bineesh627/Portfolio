@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 6,
   slug: "ev-stations-locator",
   category: "SaaS",
+  categories: ["SaaS", "Mobile Apps"],
   industry: "Transport",
   challenge: "Electric vehicle drivers need to find a charger quickly, and they also need the right one. Charger types and power levels differ, prices differ, and a station is useless if it is closed or busy. Information about stations, service centres and showrooms was not available in one simple mobile app.",
   solution: "I built the EV Stations Locator as a Django REST API with an Expo (React Native) TypeScript app. The backend stores stations with their address and map coordinates, operator, opening hours and status, along with the charger types and amenities each station offers. The mobile app lets drivers browse and search stations, and there are separate areas for service centres and showrooms plus an admin panel.",

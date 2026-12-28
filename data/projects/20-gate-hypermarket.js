@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 20,
   slug: "gate-hypermarket",
   category: "Websites",
+  categories: ["Websites", "Company Website", "Dynamic Website"],
   industry: "Retail",
   challenge: "Gate Hypermarket has four stores, and its shoppers want to see weekly flyers and find the nearest branch with the right hours. The marketing and HR teams also needed to update promotions, stores and job openings on their own, without waiting for a developer.",
   solution: "I built a fast, mobile-friendly React website with a secure admin panel. Shoppers browse promotions and digital flyers and find store details, while candidates apply through a careers page with CV upload. Staff manage pages, SEO, stores, flyers, blog posts and job applications from the admin area.",

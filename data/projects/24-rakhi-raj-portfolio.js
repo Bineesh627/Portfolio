@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 24,
   slug: "rakhi-raj-portfolio",
   category: "Websites",
+  categories: ["Websites", "Personal Portfolio"],
   industry: "Personal Branding",
   challenge: "A software developer and MCA student needed a portfolio that shows her skills, qualifications and personality clearly to recruiters. It had to look modern, feel smooth on every device and make it easy to get in touch.",
   solution: "I built a dark, animated single-page portfolio with React, Vite, Tailwind CSS, Framer Motion and GSAP. It has a hero, about, skills, qualifications and contact sections, with a bento-style layout, a custom cursor and smooth scroll animations, and it is hosted on GitHub Pages.",

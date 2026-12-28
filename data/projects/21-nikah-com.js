@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 21,
   slug: "nikah-com",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Matrimonial",
   challenge: "Families who approach the service need to understand clearly what it does. It is not a broker, and the site had to say this plainly while explaining how profiles are received, prepared and shared. Visitors also expect a calm, trustworthy and mobile-friendly experience, with an easy way to talk to the team.",
   solution: "I built a clean, minimal white website for the community, based on Community Connect Hub, with React and TanStack Start. The Home, About Us and Contact pages explain the service, with a clear four-step process, principles and advertising policy. FAQs, testimonials and WhatsApp-first contact help visitors take the next step.",

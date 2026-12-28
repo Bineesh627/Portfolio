@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 1,
   slug: "rag-chatbot",
   category: "AI Automation",
+  categories: ["AI Automation", "Web Applications"],
   industry: "Education",
   challenge: "Colleges publish admission rules, course details, circulars and timetables across PDFs, web pages and notice boards. Students and parents repeat the same questions again and again, and the support desk answers them by hand. A general chatbot is not safe here, because a made-up answer about fees or deadlines can mislead someone. The college needed answers that come only from its own documents and that staff can control.",
   solution: "I built a Django-based college assistant with a document pipeline behind it. A webpage processor and URL crawler collect the college's pages, and PDF data is processed alongside them. The chatbot answers admission questions from that collected content through a model API. Staff manage prompts, review feedback and watch the system from an admin panel and dashboard, with logging to track errors.",

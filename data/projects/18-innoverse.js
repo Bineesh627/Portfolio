@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 18,
   slug: "innoverse",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Education",
   challenge: "INNOVERSSE.AI teaches AI video creation in Malayalam. The course needed a website that explains what students will learn, shows real student work as proof, and makes enrolment simple. It also had to load quickly for learners across Kerala and the wider Malayalam-speaking community.",
   solution: "I built a lightweight landing and showcase site in HTML, CSS and JavaScript, deployed on Vercel. The home page presents the course, pricing offer and instructor, with clear enrolment buttons. A separate Student Work Showcase page displays what learners have made. SEO files, a sitemap and llms.txt make the site easy for search engines and AI tools to understand.",

@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 10,
   slug: "corepro-sales-hub",
   category: "CRM",
+  categories: ["CRM", "Web Applications"],
   industry: "Sales",
   challenge: "At Corepro Techno LLP the sales team's leads, follow-ups and monthly targets were kept in separate places. Managers had no real-time view of who was on track, executives had no single list of their assigned leads, and target progress was added up by hand at month end.",
   solution: "I built an internal Sales CRM with TanStack Start, React 19 and Firebase Firestore. It gives three kinds of users, Admin, Sales Manager and Sales Executive, their own views of the same data. Leads move through pipeline stages, and monthly targets update automatically as leads are won, so everyone sees progress without manual counting.",

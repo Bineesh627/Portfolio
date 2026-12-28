@@ -41,7 +41,12 @@ Site-stated performance indicators: Core accuracy rating 100%, Security complian
 - Video Editor & AI Content Creator at Pydart Intelli Corp Pvt Ltd (March 2026 - August 2026), Part-time, Remote, Ernakulam, Kerala, India
 - Cyber Security • Intern at RedTeam Hacker Academy (October 2024 - November 2024), Internship, Remote, Trivandrum, Kerala, India
 
-## All projects (26). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
+## All projects (31). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
+- Frontier Client Careers CRM: An All-in-One Visa Consultancy Management System [slug: frontier-client-careers-crm]: A custom-built CRM web application for visa consultancy businesses, combining lead management, sales tracking, visa document processing, payments,…
+- Aptdeal — Rental Website & Team App [slug: aptdeal]: A rental website and team app for Kozhikode, Kerala, that takes a home from the owner's first form to the tenant's keys, with homes checked by a…
+- Core Field CRM: Field Service Management Platform [slug: core-field-crm]: A multi-tenant platform for service businesses that brings leads, jobs, scheduling, offline field work, customer approvals and invoicing into one…
+- Outreach — Email Outreach & Lead Management Platform [slug: outreach]: A focused web app for personalised email outreach, with lead management, paced campaigns, automatic follow-ups, a reply inbox and PDF quotations in…
+- Conversa AI — WhatsApp Sales and Support Platform with an AI Assistant [slug: conversa-ai]: A self-contained platform that lets a business run its WhatsApp conversations, leads, campaigns and automations in one place, with an AI assistant…
 - Nikahcom.in — Matrimonial Advertising & Profile Sharing Website [slug: nikah-com]: A clean, trust-focused website for a matrimonial advertising and profile-sharing service in Kerala, with a transparent four-step process, clear…
 - Fitaval Company Website [slug: fitaval-website]: The marketing website for Fitaval, a fitness community platform, with feature sections, an FAQ, strong SEO and AI discovery files.
 - Fitaval Mobile App — Gym Discovery for iOS and Android [slug: fitaval-app]: The Fitaval member app for Android and iOS, built with Flutter, where people discover gyms, buy memberships, make bookings and track their activity.
@@ -93,6 +98,36 @@ Site-stated performance indicators: Core accuracy rating 100%, Security complian
 - Communicating with Impact (IBM SkillsBuild, June 2024)
 - Critical Soft Skills for Project Managers (IBM SkillsBuild, June 2024)
 - Edunet - SkillsBuild Orientation (IBM SkillsBuild, June 2024)
+
+## Project: Frontier Client Careers CRM: An All-in-One Visa Consultancy Management System
+Case study page (share this): https://bineeshs.vercel.app/project?slug=frontier-client-careers-crm
+Technologies: Node.js, Express 5, SQLite, HTML5, CSS3, JavaScript, Meta Graph API, WhatsApp Cloud API, Nodemailer, IMAPFlow, Multer
+Summary: A custom-built CRM web application for visa consultancy businesses, combining lead management, sales tracking, visa document processing, payments, invoicing and customer communication in one platform.
+Case study details: Frontier Client Careers CRM: Visa Consultancy Management in One Place Frontier Client Careers CRM is a custom-built web application that takes a visa consultancy's customers from first enquiry to client processing and financial tracking. What I Built - Lead management and sales pipeline with duplicate detection and follow-up tracking. - Role-based workspaces for administrators, marketers, sales officers and processing staff. - Visa documents, payments, refunds and invoices linked to customer records. - WhatsApp, email, Meta lead and Google Sheets integrations. Tech Stack Node.js, Express 5, SQLite, HTML5, CSS3, JavaScript, Meta Graph API, WhatsApp Cloud API, Nodemailer, IMAPFlow and Multer.
+
+## Project: Aptdeal — Rental Website & Team App
+Case study page (share this): https://bineeshs.vercel.app/project?slug=aptdeal
+Technologies: Next.js, React, TypeScript, Python, Django, Django REST Framework, PostgreSQL, Docker
+Summary: A rental website and team app for Kozhikode, Kerala, that takes a home from the owner's first form to the tenant's keys, with homes checked by a person, guided visits and separate screens for every role.
+Case study details: Aptdeal: From the Owner's First Form to the Tenant's Keys Aptdeal is a rental website and team app for Kozhikode, Kerala, with homes checked by a person, guided visits and separate screens for every role. What I Built - Public website where every listing is checked before it is shown. - Separate areas for tenants, owners, agents, the office team and the platform operator. - Enquiry matching and follow-through from first enquiry to closed deal. - Privacy controls for exact addresses and phone numbers. Tech Stack Next.js, React, TypeScript, Python, Django, Django REST Framework, PostgreSQL and Docker.
+
+## Project: Core Field CRM: Field Service Management Platform
+Case study page (share this): https://bineeshs.vercel.app/project?slug=core-field-crm
+Technologies: React, TypeScript, Vite, NestJS, PostgreSQL, Redis, BullMQ, Docker, WhatsApp Cloud API, Claude API
+Summary: A multi-tenant platform for service businesses that brings leads, jobs, scheduling, offline field work, customer approvals and invoicing into one system, in English and Arabic.
+Case study details: Core Field CRM: Field Service from Enquiry to Payment Core Field CRM is a multi-tenant platform that brings a service business's leads, jobs, scheduling, field work, customer approvals and invoicing into one system. What I Built - Admin dashboard for the office. - Installable offline-first app for field staff. - Customer portal with secure links for progress, reports and approvals. - NestJS and PostgreSQL backend where the database enforces the separation between companies. Tech Stack React, TypeScript, Vite, NestJS, PostgreSQL, Redis, BullMQ, Docker, the WhatsApp Cloud API and the Claude API.
+
+## Project: Outreach — Email Outreach & Lead Management Platform
+Case study page (share this): https://bineeshs.vercel.app/project?slug=outreach
+Technologies: Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, Supabase, Claude API
+Summary: A focused web app for personalised email outreach, with lead management, paced campaigns, automatic follow-ups, a reply inbox and PDF quotations in one place.
+Case study details: Outreach: Email Outreach and Lead Management Outreach is a web app for personalised email outreach that keeps leads, campaigns, replies and quotations in one place. What I Built - Lead pipeline with tags, custom fields and CSV import and export. - Paced campaigns and automatic follow-ups from a database-backed queue. - Reply inbox and PDF quotations linked to each lead. - Optional AI writing help , with nothing sent without the user's approval. Tech Stack Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, Supabase and the Claude API.
+
+## Project: Conversa AI — WhatsApp Sales and Support Platform with an AI Assistant
+Case study page (share this): https://bineeshs.vercel.app/project?slug=conversa-ai
+Technologies: Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS, Docker
+Summary: A self-contained platform that lets a business run its WhatsApp conversations, leads, campaigns and automations in one place, with an AI assistant that answers from the business's own knowledge.
+Case study details: Conversa AI: WhatsApp Sales and Support with an AI Assistant Conversa AI is a self-contained platform for running a business's WhatsApp conversations, leads, campaigns and automations in one place. It is installed once for each business. What I Built - Shared inbox, contacts and lead pipelines with campaigns, message templates and automations. - AI assistant that answers from the business's own knowledge and hands over to a person. - Eleven background workflows for incoming messages, voice notes, classification, lead qualification, human handover, follow-ups and campaigns. - Built-in simulator that stands in for WhatsApp and the AI providers during testing. Tech Stack Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS and Docker.
 
 ## Project: Nikahcom.in — Matrimonial Advertising & Profile Sharing Website
 Case study page (share this): https://bineeshs.vercel.app/project?slug=nikah-com

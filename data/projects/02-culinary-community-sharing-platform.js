@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 2,
   slug: "reciperave",
   category: "Websites",
+  categories: ["Websites", "Web Applications"],
   industry: "Food & Community",
   challenge: "Most recipe websites are static pages. People can read a recipe, but they cannot easily share their own, follow cooks they like, save recipes for later or talk with other food lovers. Home cooks wanted one friendly place to discover dishes from many cuisines and be part of a community around cooking and baking.",
   solution: "I built RecipeRave as a Django community platform. Members register, publish and manage their own recipes, and explore others by cuisine, meal type, ingredients or difficulty. They can rate, comment, bookmark, build collections and follow favourite cooks. Cooking videos sit beside recipes, and an admin panel lets administrators moderate users and submissions.",

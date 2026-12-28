@@ -1,12 +1,15 @@
-/* projects.js — Project Library (/projects): search, category pills, Load More */
+/* projects.js — Project Library (/projects): multi-category dropdown filter, Load More */
 (function () {
   'use strict';
   var S = window.Site, D = S.data, ic = S.ic, esc = S.esc;
 
   var PAGE = 9;
   var FALLBACK = 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800';
-  /* Pill order. Only categories that have at least one project are shown. Edit freely. */
-  var CATEGORY_ORDER = ['Websites', 'ERP', 'CRM', 'AI Automation', 'SaaS', 'Security'];
+  /* Order in the filter list. Only categories that have at least one project are shown. Edit freely. */
+  var CATEGORY_ORDER = ['Websites', 'Company Website', 'Dynamic Website', 'Web Applications', 'Mobile Apps', 'AI Automation', 'SaaS', 'CRM', 'ERP', 'E-Commerce', 'Personal Portfolio', 'Security'];
+
+  /* a project can be in several categories: `categories: [...]`; `category` is the main one (card badge) */
+  function catsOf(p) { return p.categories || [p.category]; }
 
   function uniq(list) { return list.filter(function (v, i) { return v && list.indexOf(v) === i; }); }
 
@@ -14,51 +17,46 @@
     S.setMetadata(D.pagesMetadata.projects);
     var all = D.projectsData;
 
-    var cats = uniq(all.map(function (p) { return p.category; }));
+    var cats = uniq([].concat.apply([], all.map(catsOf)));
     cats.sort(function (a, b) {
       var i = CATEGORY_ORDER.indexOf(a), j = CATEGORY_ORDER.indexOf(b);
       return (i < 0 ? 99 : i) - (j < 0 ? 99 : j);
     });
-    var st = { q: '', cat: 'All', shown: PAGE };
-    /* the filter lives in the address (/projects?category=CRM&q=ai) so a refresh or a shared link keeps it */
+    var st = { picked: [], shown: PAGE };
+    /* the filter lives in the address (/projects?category=CRM,SaaS) so a refresh or a shared link keeps it */
     try {
-      var sp = new URLSearchParams(window.location.search);
-      var wantCat = (sp.get('category') || '').toLowerCase();
-      cats.forEach(function (c) { if (c.toLowerCase() === wantCat) st.cat = c; });
-      st.q = (sp.get('q') || '').toLowerCase().trim();
+      var want = (new URLSearchParams(window.location.search).get('category') || '').toLowerCase().split(',');
+      st.picked = cats.filter(function (c) { return want.indexOf(c.toLowerCase()) >= 0; });
     } catch (e) {}
     function syncUrl() {
       try {
-        var sp2 = new URLSearchParams();
-        if (st.cat !== 'All') sp2.set('category', st.cat);
-        if (st.q) sp2.set('q', st.q);
-        var qs = sp2.toString();
-        history.replaceState(history.state, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
+        var qs = st.picked.length ? '?category=' + st.picked.map(encodeURIComponent).join(',') : '';
+        history.replaceState(history.state, '', window.location.pathname + qs + window.location.hash);
       } catch (e) {}
     }
 
-    function pill(label, value, count) {
-      return '<button type="button" class="lib-pill" data-cat="' + esc(value) + '" aria-pressed="false">' +
-        esc(label) + ' <span>(' + count + ')</span></button>';
+    function option(c) {
+      var n = all.filter(function (p) { return catsOf(p).indexOf(c) >= 0; }).length;
+      return '<label class="lib-option"><input type="checkbox" value="' + esc(c) + '"' + (st.picked.indexOf(c) >= 0 ? ' checked' : '') + '>' +
+        '<span>' + esc(c) + '</span><span class="n">' + n + '</span></label>';
     }
-    function count(cat) { return cat === 'All' ? all.length : all.filter(function (p) { return p.category === cat; }).length; }
 
     document.getElementById('app').innerHTML =
       '<section class="section page-top lib"><div class="container">' +
         '<nav class="lib-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Projects</span></nav>' +
         '<h1 class="lib-title">Project Library</h1>' +
         '<p class="lib-sub">Explore my work across different domains, industries, and technologies.</p>' +
-        '<label class="lib-search">' + ic('search', 22) +
-          '<span class="visually-hidden">Search projects</span>' +
-          '<input id="lib-q" type="search" autocomplete="off" placeholder="Search projects (e.g., ERP, CRM, Logistics...)">' +
-          '<span class="lib-kbd" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span>' +
-        '</label>' +
-        '<div class="lib-pills" id="lib-pills">' +
-          pill('All Projects', 'All', count('All')) +
-          cats.map(function (c) { return pill(c, c, count(c)); }).join('') +
+        '<div class="lib-filter">' +
+          '<div class="lib-drop" id="lib-drop">' +
+            '<button type="button" class="lib-toggle" id="lib-toggle" aria-expanded="false" aria-controls="lib-menu">' +
+              ic('layers', 18) + ' Filter by category <span class="lib-num" id="lib-num" hidden></span>' + ic('chevron-down', 18) +
+            '</button>' +
+            '<div class="lib-menu" id="lib-menu" role="group" aria-label="Categories" hidden>' + cats.map(option).join('') + '</div>' +
+          '</div>' +
+          '<div class="lib-chips" id="lib-chips"></div>' +
         '</div>' +
         '<div class="lib-grid" id="lib-grid"></div>' +
-        '<div class="lib-empty" id="lib-empty" hidden>No projects match your filters. Try a different search.</div>' +
+        '<div class="lib-empty" id="lib-empty" hidden>No projects in these categories yet.</div>' +
         '<div class="lib-foot"><span id="lib-count"></span><button type="button" class="lib-more" id="lib-more">Load More</button></div>' +
       '</div></section>';
 
@@ -76,12 +74,7 @@
     }
 
     function matches(p) {
-      if (st.cat !== 'All' && p.category !== st.cat) return false;
-      if (st.q) {
-        var hay = [p.title, p.description, p.category, p.industry, p.tags.join(' ')].join(' ').toLowerCase();
-        return st.q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
-      }
-      return true;
+      return !st.picked.length || catsOf(p).some(function (c) { return st.picked.indexOf(c) >= 0; });
     }
 
     function paint() {
@@ -92,27 +85,40 @@
       document.getElementById('lib-empty').hidden = list.length > 0;
       document.getElementById('lib-count').textContent = list.length ? 'Showing ' + vis.length + ' of ' + list.length + ' projects' : '';
       document.getElementById('lib-more').hidden = vis.length >= list.length;
-      document.querySelectorAll('#lib-pills .lib-pill').forEach(function (b) {
-        var on = b.getAttribute('data-cat') === st.cat;
-        b.classList.toggle('active', on); b.setAttribute('aria-pressed', on);
-      });
+      var num = document.getElementById('lib-num');
+      num.textContent = st.picked.length;
+      num.hidden = !st.picked.length;
+      document.getElementById('lib-chips').innerHTML = st.picked.map(function (c) {
+        return '<button type="button" class="lib-chip" data-cat="' + esc(c) + '" aria-label="Remove ' + esc(c) + ' filter">' + esc(c) + ' ' + ic('x', 14) + '</button>';
+      }).join('') + (st.picked.length ? '<button type="button" class="lib-clear" data-clear>Clear all</button>' : '');
       S.refreshIcons();
     }
 
-    var q = document.getElementById('lib-q');
-    q.value = st.q;
-    q.addEventListener('input', function () { st.q = q.value.toLowerCase().trim(); st.shown = PAGE; syncUrl(); paint(); });
-    document.getElementById('lib-pills').addEventListener('click', function (e) {
-      var b = e.target.closest('.lib-pill'); if (!b) return;
-      st.cat = b.getAttribute('data-cat'); st.shown = PAGE; syncUrl(); paint();
+    var drop = document.getElementById('lib-drop'), menu = document.getElementById('lib-menu'), toggle = document.getElementById('lib-toggle');
+    function openMenu(on) { menu.hidden = !on; toggle.setAttribute('aria-expanded', on); }
+    function apply() { st.shown = PAGE; syncUrl(); paint(); }
+    function boxes() { return [].slice.call(menu.querySelectorAll('input')); }
+    toggle.addEventListener('click', function () { openMenu(menu.hidden); });
+    menu.addEventListener('change', function () {
+      st.picked = boxes().filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+      apply();
+    });
+    document.getElementById('lib-chips').addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      st.picked = b.hasAttribute('data-clear') ? [] : st.picked.filter(function (c) { return c !== b.getAttribute('data-cat'); });
+      boxes().forEach(function (x) { x.checked = st.picked.indexOf(x.value) >= 0; });
+      apply();
+      toggle.focus();
+    });
+    function onOutside(e) { if (!drop.contains(e.target)) openMenu(false); }
+    function onEsc(e) { if (e.key === 'Escape' && !menu.hidden) { openMenu(false); toggle.focus(); } }
+    document.addEventListener('click', onOutside);
+    document.addEventListener('keydown', onEsc);
+    S.cleanup(function () {
+      document.removeEventListener('click', onOutside);
+      document.removeEventListener('keydown', onEsc);
     });
     document.getElementById('lib-more').addEventListener('click', function () { st.shown += PAGE; paint(); });
-
-    function onKey(e) {
-      if ((e.ctrlKey || e.metaKey) && String(e.key).toLowerCase() === 'k') { e.preventDefault(); q.focus(); q.select(); }
-    }
-    window.addEventListener('keydown', onKey);
-    S.cleanup(function () { window.removeEventListener('keydown', onKey); });
 
     paint();
   }

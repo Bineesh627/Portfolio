@@ -67,6 +67,61 @@
         {
           "type": "query",
           "key": "slug",
+          "value": "frontier-client-careers-crm"
+        }
+      ],
+      "destination": "/_prerendered/project/frontier-client-careers-crm.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "aptdeal"
+        }
+      ],
+      "destination": "/_prerendered/project/aptdeal.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "core-field-crm"
+        }
+      ],
+      "destination": "/_prerendered/project/core-field-crm.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "outreach"
+        }
+      ],
+      "destination": "/_prerendered/project/outreach.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "conversa-ai"
+        }
+      ],
+      "destination": "/_prerendered/project/conversa-ai.html"
+    },
+    {
+      "source": "/project",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
           "value": "nikah-com"
         }
       ],

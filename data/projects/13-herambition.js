@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 13,
   slug: "herambition",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Community",
   challenge: "Her Ambition is a community that supports women in their careers. Its website had to present the brand with warmth and authority, explain its programmes, and turn visitors into members, participants and partner organisations. Events also change often, so the team needed them to update without editing code.",
   solution: "I built the Her Ambition website with Next.js and TypeScript, using Framer Motion for smooth transitions. The site includes program cards with detail pop-ups, membership and events sections, career readiness and organisation pages, and founder stories. The Events calendar reads published entries from Contentful through an API route, so the team manages events from a content dashboard.",

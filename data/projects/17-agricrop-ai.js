@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 17,
   slug: "agricrop-ai",
   category: "AI Automation",
+  categories: ["AI Automation", "Web Applications"],
   industry: "Agriculture",
   challenge: "Choosing the wrong crop wastes a season's money and effort. The right choice depends on soil nutrients, acidity and local weather, which are hard to weigh by eye. Farmers and advisors needed a data-based recommendation and clear guidance for growing the chosen crop.",
   solution: "I built AgriCrop AI with Python and Django and a Scikit-Learn model. Users enter nitrogen, phosphorus, potassium, pH, temperature, humidity and rainfall, and the model suggests the most suitable crop. A crop library explains ideal conditions, fertiliser dosing, water needs and harvesting periods. Logged-in users keep a prediction history, and farmers and administrators have separate roles.",

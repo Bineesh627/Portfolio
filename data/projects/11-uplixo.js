@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 11,
   slug: "uplixo",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Career Services",
   challenge: "Students, people returning to work and working professionals often struggle with resumes, LinkedIn profiles and career direction. UpliXo needed a website that explains its career readiness and consulting services clearly, builds trust, and makes it easy to start a conversation.",
   solution: "I built the UpliXo website with TanStack Start, React 19 and Tailwind CSS v4. It presents each service and programme in a clean, animated layout, and a built-in chatbot answers common questions. Terms and Privacy pages are included, and the site is set up for simple Vercel deployment, so every push to GitHub redeploys it automatically.",

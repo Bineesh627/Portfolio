@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 16,
   slug: "kaizer-lars",
   category: "Websites",
+  categories: ["Websites", "E-Commerce"],
   industry: "Retail",
   challenge: "KAIZER LARS is a premium phone case and tech accessory brand. It needed a storefront with a bold, minimal identity in strict black and white, where colour appears only inside the products themselves. The shopping experience still had to be complete, with search, cart, wishlist and account areas, and feel smooth on every device.",
   solution: "I built the store as a single-page application with React and TanStack Start, styled with Tailwind CSS. A monochrome design system with bold typography keeps the look consistent. The home page, shop, collections and product pages are connected through slug-based routing, and predictive search, a cart drawer, a wishlist and an account area complete the shopping flow. It is live on Vercel.",

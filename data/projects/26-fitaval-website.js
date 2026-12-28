@@ -3,6 +3,7 @@ SITE_DATA.projectsData.push({
   id: 26,
   slug: "fitaval-website",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Fitness",
   challenge: "Fitaval needed a company website that explains what the platform does for gym members and gym owners, builds trust, and can be found on search engines and by AI assistants.",
   solution: "I built a fast, static marketing site with HTML, CSS and vanilla JavaScript. It explains how Fitaval helps people discover clubs, join events and challenges and grow their fitness journey, and how it helps gyms run their business. Full SEO and structured data support discovery.",

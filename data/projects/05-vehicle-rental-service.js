@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 5,
   slug: "vehicle-rental-service",
   category: "SaaS",
+  categories: ["SaaS", "Mobile Apps", "Web Applications"],
   industry: "Transport",
   challenge: "Running a vehicle rental business means taking many bookings at the same time without ever promising the same vehicle twice. Availability has to stay correct across the mobile app, the admin dashboard and the shop's staff. On top of that, different people need different access, prices change with hours, days and delivery, and unverified customers should not be able to book.",
   solution: "I built a fleet management platform with an Expo (React Native) mobile app and a Django REST backend. Before a booking is saved, the system checks the dates for overlaps, so double-booking is blocked. A signal updates vehicle availability as bookings move from upcoming to active to completed. Roles for admin, owner, staff and user control access, and customers must pass KYC verification before booking.",

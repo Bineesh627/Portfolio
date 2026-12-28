@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 9,
   slug: "e-shop",
   category: "Websites",
+  categories: ["Websites", "E-Commerce"],
   industry: "Retail",
   challenge: "Many small shops want an online store that is simple to run and works even without a browser-based setup. A normal website needs hosting and a browser, while store owners often want something that behaves like a regular Windows program they can open with a double click.",
   solution: "I built an e-commerce platform with Django 5.2 and packaged it as a standalone Windows desktop application. PyQt5 with WebEngine opens the shop in its own window, and PyInstaller bundles everything into a single executable with the SQLite database inside. A splash screen shows while Django starts, so the user needs no setup.",

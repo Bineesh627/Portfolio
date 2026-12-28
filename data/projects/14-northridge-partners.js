@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 14,
   slug: "northridge-partners",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Recruitment",
   challenge: "Northridge Partners offers talent and hiring solutions, and it needed a landing page that looks professional and explains the offer quickly. Hiring managers should understand what the firm does, see proof, and be able to start a conversation in a click. The client also wanted to change wording later without a developer.",
   solution: "I built the landing page with React and Vite, using Bootstrap 5 for a desktop-first layout that stays fully responsive. Each section is its own component, and all the text, statistics and menu links live in one content file, so updates are quick. A custom hook handles smooth scrolling and the active menu highlight, and the site deploys directly to Vercel.",

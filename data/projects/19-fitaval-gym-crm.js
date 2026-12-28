@@ -3,6 +3,7 @@ SITE_DATA.projectsData.push({
   id: 19,
   slug: "fitaval-gym-crm",
   category: "CRM",
+  categories: ["CRM", "SaaS", "Web Applications"],
   industry: "Fitness",
   challenge: "Gyms usually run member records, attendance, plans, payments and trainer schedules in separate tools. Owners lack a clear picture of the business, the front desk repeats work, and the platform team has no single place to approve gyms, track commissions and handle withdrawals.",
   solution: "I built the Fitaval web platform with React, Vite and Tailwind CSS. After one shared sign-in, gym owners and staff land in the Gym CRM, while super admins get a separate admin panel. Both talk to the live Django REST API with secure token handling, automatic session refresh and role-based routing.",

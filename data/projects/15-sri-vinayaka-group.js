@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 15,
   slug: "sri-vinayaka-group",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Transport",
   challenge: "Sri Vinayaka Group runs three businesses: sleeper buses, logistics and tours. Customers needed to find schedules, boarding points and booking details fast, often on slow mobile networks. The three services also had to feel like one trusted brand and be easy for search engines and AI tools to understand.",
   solution: "I built a lightweight multi-page static website with shared navbar and footer components. Each service has its own page with the practical details customers need, plus About, Contact and a custom 404 page. A service worker and optimised WebP images keep it fast, and SEO metadata, a sitemap, robots and llms files help search and AI discovery.",

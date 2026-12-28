@@ -16,7 +16,7 @@ Save the file, refresh the browser — done.
 | FAQ | `faq.js` |
 | Certifications | `certifications.js` |
 | Page titles / SEO descriptions | `metadata.js` |
-| Projects | `projects/` (one file per project). Each has `category` (filter pill), `industry`, optional `duration`, `status`, and `results: [{ value, label }]` for the case-study metric cards |
+| Projects | `projects/` (one file per project). Each has `category` (main one, shown on the card), optional `categories: ["CRM", "SaaS"]` (every filter it appears under; include the main one first), `industry`, optional `duration`, `status`, and `results: [{ value, label }]` for the case-study metric cards |
 | Stats strip (home page) | `profile.js` → `stats` |
 | Blog posts | `blogs/` (one file per post) |
 

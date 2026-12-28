@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 22,
   slug: "smarttuition",
   category: "ERP",
+  categories: ["ERP", "Web Applications"],
   industry: "Education",
   challenge: "Schools and tuition centres often run students, teachers, classes, exams and attendance on separate sheets and chat groups. Records go out of date, announcements are missed, and each role needs to see only the data meant for it.",
   solution: "I built SmartTuition, a unified school management platform with a React and Vite frontend and a Node.js and Express backend on MongoDB. It uses an MVC and service-layer design, JWT authentication and role-based access, so admins, teachers and students each work from one shared system.",

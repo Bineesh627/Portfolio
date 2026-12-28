@@ -31,6 +31,11 @@
     "data/certifications.js",
 
     /* projects (one file each; order here = order on the site) */
+    "data/projects/31-frontier-client-careers-crm.js",
+    "data/projects/30-aptdeal.js",
+    "data/projects/29-core-field-crm.js",
+    "data/projects/28-outreach.js",
+    "data/projects/27-conversa-ai.js",
     "data/projects/21-nikah-com.js",
     "data/projects/26-fitaval-website.js",
     "data/projects/25-fitaval-app.js",

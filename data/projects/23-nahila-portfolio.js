@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 23,
   slug: "nahila-portfolio",
   category: "Websites",
+  categories: ["Websites", "Personal Portfolio"],
   industry: "Digital Marketing",
   challenge: "A digital marketer needed a personal brand website that presents her expertise, tools, experience, education and certifications in one polished place. It had to feel premium, load fast and use only her real details, with no invented statistics or testimonials.",
   solution: "I designed and built a frontend-only portfolio in a burgundy and dusty-rose palette using HTML5, CSS3, vanilla JavaScript, Bootstrap 5 and GSAP. Each section reveals smoothly, the layout adapts from desktop to mobile, and the contact form opens a pre-filled email so no backend is needed.",

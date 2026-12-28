@@ -88,7 +88,7 @@
     }
     var metaCards = '<div class="cs-meta">' +
       metaCard('building-2', 'Industry', project.industry || 'General') +
-      metaCard('layers', 'Type', project.category || 'Project') +
+      metaCard('layers', 'Type', (project.categories || [project.category || 'Project']).join(', ')) +
       (project.duration ? metaCard('clock', 'Duration', project.duration) : metaCard('code', 'Technologies', stackTags.length + ' used')) +
       metaCard('activity', 'Status', status, status === 'Live' ? 'live' : '') +
     '</div>';
@@ -115,9 +115,11 @@
       return '<span class="cs-stack-item">' + techIcon(t) + esc(t) + '</span>';
     }).join('') + '</div>';
     var results = (project.results && project.results.length)
-      ? sectionHead('Results &amp; Impact') + '<div class="cs-results">' + project.results.map(function (r) {
+      ? sectionHead(esc(project.resultsTitle || 'Results & Impact')) + '<div class="cs-results">' + project.results.map(function (r) {
           return '<div class="cs-result"><div><strong>' + esc(r.value) + '</strong><span>' + esc(r.label) + '</span></div>' + ic('trending-up', 22) + '</div>';
         }).join('') + '</div>' : '';
+    var achievement = project.coreAchievement
+      ? sectionHead('Core Achievement') + '<p class="cs-achievement">' + esc(project.coreAchievement) + '</p>' : '';
     var details = (project.liveUrl || project.githubUrl)
       ? '<div class="cs-actions cs-actions-end">' +
           (project.liveUrl ? '<a href="' + project.liveUrl + '" target="_blank" rel="noopener noreferrer" class="btn-brand justify-content-center">' + ic('globe', 18) + ' Visit live website</a>' : '') +
@@ -141,7 +143,7 @@
         '<header class="cs-head"><span class="cs-badge">Case Study</span>' +
           '<h1 class="cs-title">' + esc(project.title) + '</h1>' +
           '<p class="cs-lead">' + esc(project.description) + '</p></header>' +
-        showcase + metaCards + tiles + featuresHtml + stackHtml + results + details +
+        showcase + metaCards + tiles + featuresHtml + stackHtml + results + achievement + details +
       '</div>' + (project.gallery && project.gallery.length ? lightboxHtml() : '') + '</section>';
 
     /* showcase carousel */

@@ -4,6 +4,7 @@ SITE_DATA.projectsData.push({
   id: 4,
   slug: "selio-marketing-co",
   category: "Websites",
+  categories: ["Websites", "Company Website"],
   industry: "Marketing",
   challenge: "A marketing company is judged by its own website. Selio needed a site that looks premium and memorable, with motion and depth, while still loading fast and working well on phones. Many animated sites become slow or heavy, which hurts exactly the visitors the company wants to win.",
   solution: "I built the Selio Marketing Co. site on Next.js 16 and React 19 with TypeScript. GSAP and Framer Motion handle the animations, Lenis gives smooth scrolling, and Three.js and OGL add 3D and WebGL visuals. Tailwind CSS 4 gives a mobile-first layout, and Next.js image and font optimisation plus code splitting keep it quick. The site is live at seliomarketing.com.",

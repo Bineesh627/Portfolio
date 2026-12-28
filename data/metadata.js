@@ -28,6 +28,31 @@ SITE_DATA.pagesMetadata = {
   }
 };
 SITE_DATA.projectsMetadata = {
+  "31": {
+    title: "Frontier Client Careers CRM - Visa Consultancy Management System",
+    description: "Custom CRM for visa consultancies with lead management, sales pipeline, visa documents, payments, invoicing, WhatsApp and email.",
+    keywords: "Visa Consultancy CRM, Lead Management, Invoicing, WhatsApp Cloud API, Node.js, Express, SQLite"
+  },
+  "30": {
+    title: "Aptdeal - Rental Website & Team App for Kozhikode",
+    description: "Rental website and team app for Kozhikode with checked listings, guided visits, enquiry matching and separate screens for every role.",
+    keywords: "Aptdeal, Rental Website, Property Rental, Kozhikode, Kerala, Next.js, Django, PostgreSQL"
+  },
+  "29": {
+    title: "Core Field CRM - Field Service Management Platform",
+    description: "Multi-tenant field service platform with CRM, dispatch, an offline field app, a customer portal and invoicing, in English and Arabic.",
+    keywords: "Core Field CRM, Field Service Management, Offline-First, Multi-Tenant SaaS, NestJS, PostgreSQL, React, Arabic"
+  },
+  "28": {
+    title: "Outreach - Email Outreach & Lead Management Platform",
+    description: "Web app for personalised email outreach with a lead pipeline, paced campaigns, automatic follow-ups, a reply inbox and PDF quotations.",
+    keywords: "Email Outreach, Lead Management, Campaigns, Follow-Ups, Next.js, Express, Supabase, Claude API"
+  },
+  "27": {
+    title: "Conversa AI - WhatsApp Sales & Support Platform with AI Assistant",
+    description: "Self-contained WhatsApp sales and support platform with a team inbox, leads, campaigns, automations and an AI assistant, built with Django and Next.js.",
+    keywords: "Conversa AI, WhatsApp CRM, AI Assistant, Django, Next.js, pgvector, Celery, Business Messaging"
+  },
   "1": {
     title: "College RAG Chatbot - Retrieval-Augmented Generation",
     description: "Developed a college chatbot leveraging Retrieval-Augmented Generation (RAG) extracting information from the college website and PDF documents.",
