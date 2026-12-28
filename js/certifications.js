@@ -1,16 +1,19 @@
-/* certifications.js — credentials page with category filter + pan/zoom lightbox */
+/* certifications.js — credentials page with multi-category dropdown filter + pan/zoom lightbox */
 (function () {
   'use strict';
   var S = window.Site, D = S.data, ic = S.ic, esc = S.esc;
 
   var FALLBACK = 'https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&q=80&w=800';
   var FILTERS = D.profile.certificationFilters;
-  var selected = 'all';
+  var picked = [];   // selected category keys; empty = show everything
+
+  function has(c, key) { return !!c.categories && c.categories.indexOf(key) !== -1; }
+  function labelOf(key) { return FILTERS.filter(function (f) { return f.key === key; })[0].label; }
 
   function cardsHtml() {
-    var list = selected === 'all'
+    var list = !picked.length
       ? D.certificationsData
-      : D.certificationsData.filter(function (c) { return c.categories && c.categories.indexOf(selected) !== -1; });
+      : D.certificationsData.filter(function (c) { return picked.some(function (k) { return has(c, k); }); });
 
     return list.map(function (c) {
       return '<div class="col-md-6 col-lg-4"><div class="card-x hoverable cert-card">' +
@@ -150,12 +153,28 @@
     wrap.addEventListener('pointercancel', endPointer);
   }
 
+  function option(f) {
+    var n = D.certificationsData.filter(function (c) { return has(c, f.key); }).length;
+    if (!n) return '';
+    return '<label class="lib-option"><input type="checkbox" value="' + esc(f.key) + '"' + (picked.indexOf(f.key) >= 0 ? ' checked' : '') + '>' +
+      '<span>' + esc(f.label) + '</span><span class="n">' + n + '</span></label>';
+  }
+
+  function paintFilter() {
+    var num = document.getElementById('lib-num');
+    num.textContent = picked.length;
+    num.hidden = !picked.length;
+    document.getElementById('lib-chips').innerHTML = picked.map(function (k) {
+      return '<button type="button" class="lib-chip" data-cat="' + esc(k) + '" aria-label="Remove ' + esc(labelOf(k)) + ' filter">' + esc(labelOf(k)) + ' ' + ic('x', 14) + '</button>';
+    }).join('') + (picked.length ? '<button type="button" class="lib-clear" data-clear>Clear all</button>' : '');
+  }
+
   function render() {
-    selected = 'all';
-    /* the filter lives in the address (/certifications?category=backend) so a refresh or shared link keeps it */
+    picked = [];
+    /* the filter lives in the address (/certifications?category=AI,Cloud) so a refresh or shared link keeps it */
     try {
-      var want = (new URLSearchParams(window.location.search).get('category') || '').toLowerCase();
-      FILTERS.forEach(function (f) { if (f.key.toLowerCase() === want) selected = f.key; });
+      var want = (new URLSearchParams(window.location.search).get('category') || '').toLowerCase().split(',');
+      picked = FILTERS.map(function (f) { return f.key; }).filter(function (k) { return want.indexOf(k.toLowerCase()) >= 0; });
     } catch (e) {}
     S.setMetadata(D.pagesMetadata.certifications);
     document.getElementById('app').innerHTML =
@@ -163,23 +182,53 @@
         '<div class="section-head"><span class="eyebrow">Credentials</span>' +
         '<h1 class="section-title">Professional Certifications</h1>' +
         '<p class="section-sub">Verified academic achievements and developer certifications</p></div>' +
-        '<div class="pill-tabs">' +
-          FILTERS.map(function (f) { return '<button type="button" class="pill-tab' + (f.key === selected ? ' active' : '') + '" data-key="' + f.key + '">' + esc(f.label) + '</button>'; }).join('') +
+        '<div class="lib-filter cert-filter">' +
+          '<div class="lib-drop" id="lib-drop">' +
+            '<button type="button" class="lib-toggle" id="lib-toggle" aria-expanded="false" aria-controls="lib-menu">' +
+              ic('layers', 18) + ' Filter by category <span class="lib-num" id="lib-num" hidden></span>' + ic('chevron-down', 18) +
+            '</button>' +
+            '<div class="lib-menu" id="lib-menu" role="group" aria-label="Categories" hidden>' + FILTERS.map(option).join('') + '</div>' +
+          '</div>' +
+          '<div class="lib-chips" id="lib-chips"></div>' +
         '</div>' +
         '<div class="row g-4" id="certs-grid"></div>' +
       '</div></section>';
 
-    var tabs = document.querySelectorAll('.pill-tab');
-    tabs.forEach(function (b) {
-      b.addEventListener('click', function () {
-        selected = b.getAttribute('data-key');
-        try {
-          history.replaceState(history.state, '', window.location.pathname + (selected === 'all' ? '' : '?category=' + encodeURIComponent(selected)) + window.location.hash);
-        } catch (e) {}
-        tabs.forEach(function (x) { x.classList.toggle('active', x === b); });
-        paintGrid();
-      });
+    var drop = document.getElementById('lib-drop'), menu = document.getElementById('lib-menu'), toggle = document.getElementById('lib-toggle');
+    function openMenu(on) { menu.hidden = !on; toggle.setAttribute('aria-expanded', on); }
+    function boxes() { return [].slice.call(menu.querySelectorAll('input')); }
+    function apply() {
+      try {
+        var qs = picked.length ? '?category=' + picked.map(encodeURIComponent).join(',') : '';
+        history.replaceState(history.state, '', window.location.pathname + qs + window.location.hash);
+      } catch (e) {}
+      paintFilter();
+      paintGrid();
+    }
+    toggle.addEventListener('click', function () { openMenu(menu.hidden); });
+    menu.addEventListener('change', function () {
+      picked = boxes().filter(function (b) { return b.checked; }).map(function (b) { return b.value; });
+      apply();
     });
+    document.getElementById('lib-chips').addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      e.stopPropagation();   // the chip is re-rendered away, so keep the outside-click handler from seeing it
+      picked = b.hasAttribute('data-clear') ? [] : picked.filter(function (k) { return k !== b.getAttribute('data-cat'); });
+      boxes().forEach(function (x) { x.checked = picked.indexOf(x.value) >= 0; });
+      openMenu(false);
+      apply();
+      toggle.focus();
+    });
+    function onOutside(e) { if (!drop.contains(e.target)) openMenu(false); }
+    function onEsc(e) { if (e.key === 'Escape' && !menu.hidden) { openMenu(false); toggle.focus(); } }
+    document.addEventListener('click', onOutside);
+    document.addEventListener('keydown', onEsc);
+    S.cleanup(function () {
+      document.removeEventListener('click', onOutside);
+      document.removeEventListener('keydown', onEsc);
+    });
+
+    paintFilter();
     paintGrid();
   }
 

@@ -340,6 +340,61 @@ SITE_DATA.skillsData = [
     name: "Vercel",
     levelLabel: "Intermediate",
     category: "tools"
+  },
+  {
+    name: "Django REST Framework",
+    levelLabel: "Advanced",
+    category: "backend"
+  },
+  {
+    name: "NestJS",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "PostgreSQL",
+    levelLabel: "Advanced",
+    category: "backend"
+  },
+  {
+    name: "pgvector",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Redis",
+    levelLabel: "Advanced",
+    category: "backend"
+  },
+  {
+    name: "BullMQ",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Celery",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Supabase",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "WhatsApp Cloud API",
+    levelLabel: "Advanced",
+    category: "backend"
+  },
+  {
+    name: "Meta Graph API",
+    levelLabel: "Intermediate",
+    category: "backend"
+  },
+  {
+    name: "Claude API",
+    levelLabel: "Advanced",
+    category: "ai"
   }
 ];
 ;

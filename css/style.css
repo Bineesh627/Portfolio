@@ -839,6 +839,11 @@ svg.lucide { flex: none; vertical-align: -0.125em; }
 .lib-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .lib-chip { padding: 0.45rem 0.9rem; border: 1px solid var(--primary-ring); background: var(--primary-soft); color: var(--primary); }
 .lib-clear { border: 0; background: transparent; color: var(--muted); text-decoration: underline; }
+/* certifications page: same filter, centred under the heading */
+.cert-filter { flex-direction: column; margin: 0 0 2.25rem; }
+.cert-filter .lib-menu { left: 50%; transform: translateX(-50%); }
+.cert-filter .lib-chips { justify-content: center; }
+.cert-filter .lib-chips:empty { display: none; }
 .lib-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2rem; }
 @media (max-width: 991px) { .lib-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .lib-grid { grid-template-columns: 1fr; } }
@@ -919,6 +924,9 @@ svg.lucide { flex: none; vertical-align: -0.125em; }
 .cs-meta-card.live { background: linear-gradient(180deg, rgba(74, 222, 128, .14), rgba(74, 222, 128, .04)); border-color: rgba(74, 222, 128, .45); box-shadow: 0 0 28px rgba(74, 222, 128, .12); }
 .cs-meta-card.live .v { color: var(--success); }
 .cs-meta-card.live .cs-meta-ic { color: var(--success); background: rgba(74, 222, 128, .12); border-color: rgba(74, 222, 128, .4); }
+.cs-meta-card > div { min-width: 0; overflow-wrap: anywhere; }
+/* phones: two cards per row are too narrow for icon + text side by side, so stack them */
+@media (max-width: 575px) { .cs-meta-card { flex-direction: column; align-items: flex-start; gap: 0.7rem; padding: 1rem; } }
 
 .cs-sec { display: flex; align-items: center; gap: 0.55rem; font-size: 1.4rem; margin: 2.6rem 0 1rem; }
 .cs-sec svg { color: var(--primary); flex: none; }

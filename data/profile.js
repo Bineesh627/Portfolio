@@ -121,7 +121,6 @@ SITE_DATA.profile = {
     { key: "entrepreneurship", label: "Entrepreneurship" }
   ],
   certificationFilters: [                  // key must match an entry of "categories" in data/certifications.js
-    { key: "all",         label: "All" },
     { key: "Featured",    label: "Featured" },
     { key: "AI",          label: "AI" },
     { key: "Security",    label: "Security" },
