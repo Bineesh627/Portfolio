@@ -135,7 +135,7 @@
       '</div></div>';
     }).join('');
     return '<section class="section section-alt" id="experience"><div class="container">' +
-      head('Experience', 'Professional Timeline', 'My leadership roles and software engineering background') +
+      head('Experience', 'Professional Timeline', 'My AI engineering and software development background') +
       '<div class="timeline">' + items + '</div></div></section>';
   }
 

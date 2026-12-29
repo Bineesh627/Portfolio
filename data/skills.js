@@ -395,6 +395,41 @@ SITE_DATA.skillsData = [
     name: "Claude API",
     levelLabel: "Advanced",
     category: "ai"
+  },
+  {
+    name: "RAG",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Keras",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "OpenCV",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Federated Learning",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "ChromaDB",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Ollama",
+    levelLabel: "Intermediate",
+    category: "ai"
+  },
+  {
+    name: "Hugging Face",
+    levelLabel: "Intermediate",
+    category: "ai"
   }
 ];
 ;

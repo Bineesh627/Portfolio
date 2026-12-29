@@ -5,6 +5,7 @@ SITE_DATA.projectsData.push({
   slug: "fitaval",
   category: "SaaS",
   industry: "Fitness",
+  status: "MVP",
   challenge: "Gyms usually run member records, attendance, subscriptions, payments and staff schedules in separate tools. Owners lack a clear picture of the business, the front desk repeats work, members have no simple app, and onboarding a new gym is slow.",
   solution: "I built Fitaval as one multi-tenant platform with three connected surfaces: a member mobile app built with Flutter, a gym management CRM, and a super-admin console. A unified sign-in portal sends each person to the right place. Gym owners run daily operations, and the platform team verifies gyms and oversees payouts.",
   features: [
@@ -25,7 +26,7 @@ SITE_DATA.projectsData.push({
   liveUrl: "https://www.fitaval.com/",
   caseStudyContent: `
 <h1>Fitaval: One Platform for the Whole Fitness Business</h1>
-<p>Fitaval is a multi-tenant fitness club management platform I co-founded and lead as <strong>CTO</strong>. It replaces the patchwork of disconnected tools gyms rely on with a single connected system for owners, staff, trainers, members and the platform team itself.</p>
+<p>Fitaval is a multi-tenant fitness club management platform, currently at MVP stage, that I build as a <strong>Software Engineer</strong>. It replaces the patchwork of disconnected tools gyms rely on with a single connected system for owners, staff, trainers, members and the platform team itself.</p>
 <h2>The Problem</h2>
 <p>Gyms typically run member records, attendance, subscriptions, payments, staff schedules and reviews in separate tools. Owners lack a clear picture, front-desk teams repeat work, and onboarding a new gym is slow.</p>
 <h2>Three Connected Surfaces</h2>
@@ -46,12 +47,12 @@ SITE_DATA.projectsData.push({
 <p>Several gyms share one platform, so every role and tenant boundary has to be precise. Subscriptions, wallets, payments and attendance must stay consistent with each other, and the product has to feel simple to a gym owner while carrying a lot of business logic underneath.</p>
 <blockquote><p>The goal is not another gym app. It is a business operating system for fitness.</p></blockquote>
 <h2>My Role</h2>
-<p>As co-founder and CTO I own product architecture, engineering delivery and the technical roadmap across the mobile app and web platforms.</p>
+<p>As Software Engineer I own product architecture, engineering delivery and the technical roadmap across the mobile app and web platforms.</p>
 `,
   specs: [
     { label: "Category", value: "Fitness SaaS Platform" },
     { label: "Surfaces", value: "Mobile App \u00b7 Gym CRM \u00b7 Super Admin" },
-    { label: "My Role", value: "Co-founder & CTO" },
+    { label: "My Role", value: "Software Engineer" },
     { label: "Model", value: "Multi-tenant, role-based" }
   ],
   gallery: []

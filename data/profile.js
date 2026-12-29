@@ -9,7 +9,7 @@ SITE_DATA.profile = {
   name: "Bineesh S",
   brandInitial: "B",                       // letter shown in the logo square
   baseUrl: "https://bineeshs.vercel.app",  // used for SEO / canonical links
-  baseTitle: "Bineesh S — AI Developer, Cybersecurity Expert & Tech Entrepreneur",
+  baseTitle: "Bineesh S — AI Engineer & Python Developer",
 
   /* ---- contact ---- */
   location: "Alappuzha, Kerala, India",
@@ -24,9 +24,9 @@ SITE_DATA.profile = {
   hero: {
     greeting: "Hello, I’m",
     roles: ["AI Engineer", "AI Developer", "Python Developer", "Cybersecurity Expert"],  // typed one after another
-    description: "Freelance AI Engineer and Python Developer specializing in Machine Learning, Deep Learning, and Computer Vision solutions. Dedicated to building advanced intelligent agents, training custom neural networks, and deploying secure full-stack automation pipelines.",
+    description: "AI Engineer with 2 years of freelance experience. I build LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them.",
     image: "assets/img/profile/profile-workmode.webp",
-    imageAlt: "Bineesh S — AI Engineer & Tech Founder in Work Mode",
+    imageAlt: "Bineesh S — AI Engineer in Work Mode",
     primaryButton: "Get in touch",
     secondaryButton: "View projects"
   },
@@ -34,12 +34,12 @@ SITE_DATA.profile = {
   /* ---- about section ---- */
   about: {
     title: "About Bineesh S",
-    subtitle: "Tech Innovator, AI Engineer & Founder",
+    subtitle: "AI Engineer & Python Developer",
     image: "assets/img/profile/profile-pic.webp",
-    imageAlt: "Bineesh S — AI Developer, Cybersecurity Specialist & Tech Entrepreneur Profile",
+    imageAlt: "Bineesh S — AI Engineer & Python Developer Profile",
     paragraphs: [
-      "AI Engineer and Python developer specializing in advanced machine learning model development, computer vision, and privacy-preserving federated architectures. Highly motivated developer with a proven capability of training neural networks, designing intelligent agents, and deploying explainable AI tools.",
-      "Leveraging deep learning frameworks (PyTorch, TensorFlow) and federated learning structures (Flower) alongside cybersecurity methodologies to architect secure, intelligence-driven software ecosystems and interactive data workspaces."
+      "AI Engineer with 2 years of freelance experience and 31+ projects. I build LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them, using LangChain, PyTorch, TensorFlow and Django.",
+      "I have published AI models and datasets on Hugging Face, and I combine AI with full-stack and cybersecurity skills to turn ideas into working products."
     ],
     facts: [
       { label: "Name", value: "Bineesh S" },
@@ -118,7 +118,7 @@ SITE_DATA.profile = {
     { key: "cybersecurity",    label: "Cybersecurity" },
     { key: "frontend",         label: "Frontend" },
     { key: "tools",            label: "Tools" },
-    { key: "entrepreneurship", label: "Entrepreneurship" }
+    { key: "entrepreneurship", label: "Business" }
   ],
   certificationFilters: [                  // key must match an entry of "categories" in data/certifications.js
     { key: "Featured",    label: "Featured" },

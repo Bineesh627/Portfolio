@@ -5,7 +5,7 @@ SITE_DATA.qualificationsData = [
     degree: "Bachelor of Computer Applications (BCA)",
     field: "Computer Science",
     institution: "IHRD College of Applied Science, Karthikappally",
-    description: "Currently pursuing a BCA degree, specializing in computer applications, software development, and information technology principles.",
+    description: "Completed a BCA degree, specializing in computer applications, software development, and information technology principles.",
     graduation_date: "2025-05-25",
     highlights: []
   },

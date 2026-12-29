@@ -1,9 +1,9 @@
 # Bineesh S
 
-Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI Expert, Python Developer, and Cybersecurity professional. Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval.
+Developer portfolio of Bineesh S: AI Engineer and Python developer who builds LLM, RAG and computer vision applications.
 
 ## About
-* **Bio**: Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Aspiring Full-Stack Developer specializing in Industry 4.0 technologies (AI, Full Stack, Cybersecurity). Proactive, self-taught, and passionate about creating modern, robust applications, designing intelligent platforms, and solving complex technical challenges.
+* **Bio**: AI Engineer with 2 years of freelance experience and 31+ projects. Builds LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them, using LangChain, PyTorch, TensorFlow and Django. Published AI models and datasets on Hugging Face.
 * **Location**: Alappuzha, Kerala, India
 * **Resume/Portfolio**: https://bineeshs.vercel.app/
 * **Email**: sbineesh172@gmail.com
@@ -20,7 +20,7 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 ## Core Technical Skills
 
 ### AI & ML
-* Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, TensorFlow, PyTorch, Data Analysis, AI Model Development
+* Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, TensorFlow, Keras, PyTorch, Scikit-Learn, LangChain, RAG, ChromaDB, Ollama, OpenCV, Federated Learning, Claude API, Data Analysis, AI Model Development
 
 ### Backend
 * Django, Python, MongoDB, MySQL
@@ -34,7 +34,7 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 ### Tools
 * Git, Docker, Figma, VS Code, Linux, Postman, Burp Suite, Nmap
 
-### Entrepreneurship
+### Business
 * Business Strategy, Product Development, Market Research, Financial Planning, Team Leadership, Project Management, Innovation Management
 
 ### Video & AI Media Production
@@ -44,18 +44,22 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 
 ## Professional Experience
 
-### Co-founder & CTO
+### AI Engineer (Freelance, Remote)
+* **Company**: Freelance (2024 - Present)
+* **Description**: Build AI and machine learning solutions, Python backends and APIs, and automation for clients, along with web applications and websites.
+
+### Software Engineer (Part-time, Hybrid)
 * **Company**: Fitaval (August 2026 - Present)
-* **Description**: Co-founded Fitaval, a multi-tenant fitness business platform, and lead its technology: mobile app, gym management CRM, and super-admin platform. Responsible for product architecture, engineering and the technical roadmap.
+* **Description**: Own product architecture, engineering and the technical roadmap for a multi-tenant fitness business platform, currently at MVP stage: Flutter member app, React gym CRM and super-admin panel on a Django REST API.
 * **Website**: https://www.fitaval.com/
 * **Facebook**: https://www.facebook.com/p/Fitaval-61593216647087/
 * **Instagram**: https://www.instagram.com/fitaval.app
 * **LinkedIn**: https://www.linkedin.com/company/fitaval/
 
-### Co-founder & CAIO (Part-time, Remote)
-* **Company**: Corepro Techno LLP (March 2026 - Present)
+### AI Engineer (Part-time, Remote)
+* **Company**: Corepro Techno LLP (March 2026 - December 2026)
 * **Location**: Malappuram, Kerala, India
-* **Description**: Co-founded Corepro Techno LLP and lead AI strategy as Chief AI Officer, product innovation, and the development of AI-powered software solutions and intelligent automation systems.
+* **Description**: Led AI strategy and product innovation, developed AI-powered software and intelligent automation systems, and built an internal sales CRM.
 * **Website**: https://www.coreprotechno.com
 * **Instagram**: https://www.instagram.com/coreprotechno/
 * **LinkedIn**: https://www.linkedin.com/company/coreprotechno/
@@ -70,7 +74,7 @@ Developer portfolio of Bineesh S: Tech-Driven Innovator, Tech Entrepreneur, AI E
 * **Website**: https://www.pydart.in/
 * **LinkedIn**: https://in.linkedin.com/company/pydart-intelli-corp
 
-### Cyber Security • Intern (Internship, Remote)
+### Cyber Security Intern (Internship, Remote)
 * **Company**: RedTeam Hacker Academy (October 2024 - November 2024)
 * **Location**: Trivandrum, Kerala, India
 * **Description**: Completed an internship on Cyber Security at RedTeam Hacker Academy, Trivandrum, where I gained hands-on knowledge of basic hacking methods, security concepts, and defensive techniques used in cybersecurity.

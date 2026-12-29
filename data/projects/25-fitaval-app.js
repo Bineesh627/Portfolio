@@ -5,6 +5,7 @@ SITE_DATA.projectsData.push({
   category: "SaaS",
   categories: ["SaaS", "Mobile Apps"],
   industry: "Fitness",
+  status: "MVP",
   challenge: "People who want to start training struggle to find nearby gyms, compare memberships and keep their progress in one place. Gyms need an easy way to reach new members and manage bookings.",
   solution: "I built the Fitaval member app with Flutter and Dart for Android and iOS. It connects to the Django REST API for sign-in with Google or Apple, gym discovery, membership purchase, bookings, activity and notifications, with tokens kept in secure storage.",
   features: [

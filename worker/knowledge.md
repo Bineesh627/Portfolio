@@ -3,11 +3,11 @@
 # BINEESH S: PORTFOLIO KNOWLEDGE
 ## Identity
 Name: Bineesh S
-Roles: AI Engineer, AI Developer, Python Developer, Cybersecurity Expert; also a tech entrepreneur (co-founder of Corepro Techno LLP and Fitaval).
+Roles: AI Engineer, AI Developer, Python Developer, Cybersecurity Expert.
 Location: Alappuzha, Kerala, India
 Work status: Independent (Freelancer). Open for freelance & contract projects.
-Tagline: Freelance AI Engineer and Python Developer specializing in Machine Learning, Deep Learning, and Computer Vision solutions. Dedicated to building advanced intelligent agents, training custom neural networks, and deploying secure full-stack automation pipelines.
-About: AI Engineer and Python developer specializing in advanced machine learning model development, computer vision, and privacy-preserving federated architectures. Highly motivated developer with a proven capability of training neural networks, designing intelligent agents, and deploying explainable AI tools. Leveraging deep learning frameworks (PyTorch, TensorFlow) and federated learning structures (Flower) alongside cybersecurity methodologies to architect secure, intelligence-driven software ecosystems and interactive data workspaces.
+Tagline: AI Engineer with 2 years of freelance experience. I build LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them.
+About: AI Engineer with 2 years of freelance experience and 31+ projects. I build LLM and RAG assistants, NLP and computer vision models, and the Python backends behind them, using LangChain, PyTorch, TensorFlow and Django. I have published AI models and datasets on Hugging Face, and I combine AI with full-stack and cybersecurity skills to turn ideas into working products.
 Portfolio website: https://bineeshs.vercel.app/
 
 ## Contact and social links (share ONLY when the visitor asks)
@@ -36,10 +36,11 @@ Engagement: freelance, contract and milestone-based projects, plus consultations
 Site-stated performance indicators: Core accuracy rating 100%, Security compliance 98%, On-time delivery 95%.
 
 ## Experience summary (newest first)
-- Co-founder & CTO at Fitaval (August 2026 - Present), Part-time, Hybrid, PRIICE, PSMO Tirurangadi, Tirurangadi, Malappuram, Kerala 676306
-- Co-founder & CAIO at Corepro Techno LLP (March 2026 - Present), Part-time, Remote, Malappuram, Kerala, India
+- AI Engineer at Freelance (2024 - Present), Freelance, Remote, Alappuzha, Kerala, India
+- Software Engineer at Fitaval (August 2026 - Present), Part-time, Hybrid, PRIICE, PSMO Tirurangadi, Tirurangadi, Malappuram, Kerala 676306
+- AI Engineer at Corepro Techno LLP (March 2026 - December 2026), Part-time, Remote, Malappuram, Kerala, India
 - Video Editor & AI Content Creator at Pydart Intelli Corp Pvt Ltd (March 2026 - August 2026), Part-time, Remote, Ernakulam, Kerala, India
-- Cyber Security • Intern at RedTeam Hacker Academy (October 2024 - November 2024), Internship, Remote, Trivandrum, Kerala, India
+- Cyber Security Intern at RedTeam Hacker Academy (October 2024 - November 2024), Internship, Remote, Trivandrum, Kerala, India
 
 ## All projects (31). For any project, share its case study page: https://bineeshs.vercel.app/project?slug=SLUG
 - Frontier Client Careers CRM: An All-in-One Visa Consultancy Management System [slug: frontier-client-careers-crm]: A custom-built CRM web application for visa consultancy businesses, combining lead management, sales tracking, visa document processing, payments,…
@@ -127,7 +128,7 @@ Case study details: Outreach: Email Outreach and Lead Management Outreach is a w
 Case study page (share this): https://bineeshs.vercel.app/project?slug=conversa-ai
 Technologies: Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS, Docker
 Summary: A self-contained platform that lets a business run its WhatsApp conversations, leads, campaigns and automations in one place, with an AI assistant that answers from the business's own knowledge.
-Case study details: Conversa AI: WhatsApp Sales and Support with an AI Assistant Conversa AI is a self-contained platform for running a business's WhatsApp conversations, leads, campaigns and automations in one place. It is installed once for each business. What I Built - Shared inbox, contacts and lead pipelines with campaigns, message templates and automations. - AI assistant that answers from the business's own knowledge and hands over to a person. - Eleven background workflows for incoming messages, voice notes, classification, lead qualification, human handover, follow-ups and campaigns. - Built-in simulator that stands in for WhatsApp and the AI providers during testing. Tech Stack Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS and Docker.
+Case study details: Conversa AI: WhatsApp Sales and Support with an AI Assistant Conversa AI is a self-contained platform for running a business's WhatsApp conversations, leads, campaigns and automations in one place. It is installed once for each business. What I Built - Shared inbox, contacts and lead pipelines with campaigns, message templates and automations. - AI assistant that answers from the business's own knowledge and hands over to a person. - Eleven background workflows for incoming messages, voice notes, classification, lead qualification, human handover, follow-ups and campaigns. - Hybrid search that combines pgvector embeddings with full-text search and merges both rankings. - 570+ automated tests covering the backend. - Built-in simulator that stands in for WhatsApp and the AI providers during testing. Tech Stack Python, Django, PostgreSQL with pgvector, Redis, Celery, Next.js, React, TypeScript, Tailwind CSS and Docker.
 
 ## Project: Nikahcom.in — Matrimonial Advertising & Profile Sharing Website
 Case study page (share this): https://bineeshs.vercel.app/project?slug=nikah-com
@@ -176,7 +177,7 @@ Case study page (share this): https://bineeshs.vercel.app/project?slug=fitaval-g
 Live website (share only if asked to see it): https://partner.fitaval.com/
 Technologies: React, Vite, Tailwind CSS, Radix UI, JavaScript, Django REST Framework
 Summary: A web platform for gyms: a Gym CRM for owners and staff, plus a super-admin panel for approvals, commissions and withdrawals, built with React, Vite and Tailwind CSS on a Django REST API.
-Case study details: Fitaval Gym CRM: Run the Whole Gym from One Dashboard The Fitaval CRM is the web side of the Fitaval platform I co-founded and lead as CTO. Gym owners and staff manage members, attendance, plans, trainers and finances, while super admins oversee gyms, users, commissions and withdrawals. Tech Stack React 18, Vite, Tailwind CSS and Radix UI, talking to a Django REST Framework API.
+Case study details: Fitaval Gym CRM: Run the Whole Gym from One Dashboard The Fitaval CRM is the web side of the Fitaval platform, currently at MVP stage, that I build as a Software Engineer. Gym owners and staff manage members, attendance, plans, trainers and finances, while super admins oversee gyms, users, commissions and withdrawals. Tech Stack React 18, Vite, Tailwind CSS and Radix UI, talking to a Django REST Framework API.
 
 ## Project: Gate Hypermarket — Retail Website with Flyers, Stores & Careers
 Case study page (share this): https://bineeshs.vercel.app/project?slug=gate-hypermarket
@@ -362,20 +363,27 @@ Link (share this): https://bineeshs.vercel.app/blog?slug=karate-blackbelt-milest
 Published: 29 Dec 2019 | Category: Achievements | Reading time: 3 min | Tags: Karate, Black Belt, Sho Dan, Martial Arts, Milestone
 Content: A Milestone in My Karate Journey: Achieving Sho Dan Black Belt On 29 December 2019 , I reached an important milestone in my martial arts journey by earning the Sho Dan (1st Dan) Black Belt from Focus Sports Karate Club . This achievement represents years of dedication, disciplined training, and a commitment to continuous self-improvement. About the Certification The Certificate of Dan Grade was awarded by Focus Sports Karate Club , which is affiliated with GI Toku Kai Karate Do Kerala and the Alleppey District Karate Association . The certificate officially recognizes the successful completion of the required traditional karate training and promotion to the rank of Sho Dan , marking the transition from student to a more advanced practitioner of the art. What Sho Dan Means Sho Dan, or First Degree Black Belt , is not the end of learning. Instead, it marks the beginning of a deeper understanding of karate. It reflects the ability to demonstrate strong technical skills while embracing the values of discipline, respect, perseverance, humility, and responsibility. Achieving this rank requires consistent practice, physical fitness, mental focus, and a dedication to mastering the principles of traditional karate. Lessons Learned Through Karate Throughout my training, karate has taught me valuable life skills beyond self-defense: - Self-discipline and consistency: Showing up to train, even when tired, builds character. - Confidence under pressure: Facing opponents and examinations prepares you for high-stakes situations. - Respect: Valuing teachers, fellow practitioners, and the rules of the Dojo. - Mental resilience and focus: Overcoming physical exhaustion and staying alert. - Patience and continuous learning: Realizing that mastery is a gradual process. These lessons continue to influence both my personal and professional life. A Moment of Pride Receiving this certificate was a proud moment and a reminder that persistence and hard work always lead to growth. Every training session, challenge, and examination contributed to reaching this milestone. I am grateful to my instructors, mentors, and everyone at Focus Sports Karate Club for their guidance and support throughout my journey. Looking Ahead Although earning the Sho Dan Black Belt is a significant achievement, it is only the beginning of a lifelong journey in martial arts. I remain committed to improving my…
 
-## Experience: Co-founder & CTO at Fitaval
+## Experience: AI Engineer at Freelance
+Period: 2024 - Present (current role)
+Employment type: Freelance
+Work mode: Remote
+Location: Alappuzha, Kerala, India
+What he does / did: Build AI and machine learning solutions, Python backends and APIs, and automation for clients, along with web applications and websites. 2 years of freelance experience.
+
+## Experience: Software Engineer at Fitaval
 Period: August 2026 - Present (current role)
 Employment type: Part-time
 Work mode: Hybrid
 Location: PRIICE, PSMO Tirurangadi, Tirurangadi, Malappuram, Kerala 676306
-What he does / did: Co-founded Fitaval, a multi-tenant fitness business platform, and lead its technology: mobile app, gym management CRM, and super-admin platform. Responsible for product architecture, engineering and the technical roadmap.
+What he does / did: Own product architecture, engineering and the technical roadmap for a multi-tenant fitness business platform, currently at MVP stage. Built the Flutter member app, the React gym CRM and the super-admin panel on a Django REST API.
 Company website (share only if asked): https://www.fitaval.com/
 
-## Experience: Co-founder & CAIO at Corepro Techno LLP
-Period: March 2026 - Present (current role)
+## Experience: AI Engineer at Corepro Techno LLP
+Period: March 2026 - December 2026 (completed)
 Employment type: Part-time
 Work mode: Remote
 Location: Malappuram, Kerala, India
-What he does / did: Co-founded Corepro Techno LLP and lead AI strategy as Chief AI Officer, product innovation, and the development of AI-powered software solutions and intelligent automation systems.
+What he does / did: Led AI strategy and product innovation, developed AI-powered software and intelligent automation systems, and built an internal sales CRM with role-based access, lead pipelines and monthly target tracking.
 Company website (share only if asked): https://www.coreprotechno.com
 
 ## Experience: Video Editor & AI Content Creator at Pydart Intelli Corp Pvt Ltd
@@ -383,10 +391,10 @@ Period: March 2026 - August 2026 (completed)
 Employment type: Part-time
 Work mode: Remote
 Location: Ernakulam, Kerala, India
-What he does / did: Working in a part-time remote video editing role, integrating advanced image generation to create video components, designing seamless image-fade animations, and leveraging AI video generation models to build engaging video content.
+What he does / did: Produced video content in a part-time remote role, using image generation to create video components, designing image-fade animations, and using AI video generation models to build engaging video content.
 Company website (share only if asked): https://www.pydart.in/
 
-## Experience: Cyber Security • Intern at RedTeam Hacker Academy
+## Experience: Cyber Security Intern at RedTeam Hacker Academy
 Period: October 2024 - November 2024 (completed)
 Employment type: Internship
 Work mode: Remote
@@ -395,17 +403,17 @@ What he does / did: Completed an internship on Cyber Security at RedTeam Hacker 
 Company website (share only if asked): https://redteamacademy.com/
 
 ## Education
-- Bachelor of Computer Applications (BCA) (Computer Science), IHRD College of Applied Science, Karthikappally, graduation/completion 25 May 2025. Currently pursuing a BCA degree, specializing in computer applications, software development, and information technology principles.
+- Bachelor of Computer Applications (BCA) (Computer Science), IHRD College of Applied Science, Karthikappally, graduation/completion 25 May 2025. Completed a BCA degree, specializing in computer applications, software development, and information technology principles.
 - HSC Biology Science (Higher Secondary School Certificate), G.H.S.S Mangalam School, Aratupuzha, graduation/completion 30 Jun 2022. Completed higher secondary education with a focus on biology science, gaining in-depth knowledge of biological concepts alongside foundational sciences.
 - SSLC Examination (Secondary School Certificate), St. Thomas Higher Secondary School, Karthikapally, graduation/completion 29 Feb 2020. Successfully completed secondary education, laying a strong foundation in core academic subjects and developing essential skills.
 
 ## Skills and proficiency
 - Frontend: HTML (Expert), CSS (Expert), JavaScript (Advanced), Bootstrap (Advanced), React (Intermediate), UI/UX (Intermediate), TypeScript (Intermediate), Tailwind CSS (Intermediate), Next.js (Intermediate), Vite (Intermediate), TanStack Start (Intermediate), Framer Motion (Intermediate), GSAP (Intermediate), React Native (Intermediate), Expo (Intermediate), Flutter (Intermediate), Dart (Intermediate)
-- Backend: Django (Advanced), Python (Expert), MongoDB (Advanced), MySQL (Expert), Node.js (Intermediate), Express.js (Intermediate), Firebase (Intermediate), SQLite (Intermediate)
+- Backend: Django (Advanced), Python (Expert), MongoDB (Advanced), MySQL (Expert), Node.js (Intermediate), Express.js (Intermediate), Firebase (Intermediate), SQLite (Intermediate), Django REST Framework (Advanced), NestJS (Intermediate), PostgreSQL (Advanced), pgvector (Intermediate), Redis (Advanced), BullMQ (Intermediate), Celery (Intermediate), Supabase (Intermediate), WhatsApp Cloud API (Advanced), Meta Graph API (Intermediate)
 - Tools: Git (Advanced), Docker (Basic), Figma (Intermediate), VS Code (Expert), Linux (Expert), Postman (Advanced), Burp Suite (Intermediate), Nmap (Intermediate), Vercel (Intermediate)
 - Cybersecurity: Penetration Testing (Expert), Vulnerability Assessment (Advanced), Network Security (Advanced), Ethical Hacking (Expert), Security Auditing (Advanced), Incident Response (Intermediate), Risk Assessment (Advanced)
-- AI & ML: Machine Learning (Expert), Deep Learning (Advanced), Natural Language Processing (Advanced), Computer Vision (Intermediate), TensorFlow (Advanced), PyTorch (Intermediate), Data Analysis (Expert), AI Model Development (Expert), LangChain (Intermediate), Scikit-Learn (Intermediate), NumPy (Intermediate), Pandas (Intermediate)
-- Entrepreneurship: Business Strategy (Expert), Product Development (Advanced), Market Research (Advanced), Financial Planning (Intermediate), Team Leadership (Expert), Project Management (Advanced), Innovation Management (Expert)
+- AI & ML: Machine Learning (Expert), Deep Learning (Advanced), Natural Language Processing (Advanced), Computer Vision (Intermediate), TensorFlow (Advanced), PyTorch (Intermediate), Data Analysis (Expert), AI Model Development (Expert), LangChain (Intermediate), Scikit-Learn (Intermediate), NumPy (Intermediate), Pandas (Intermediate), Claude API (Advanced), RAG (Intermediate), Keras (Intermediate), OpenCV (Intermediate), Federated Learning (Intermediate), ChromaDB (Intermediate), Ollama (Intermediate), Hugging Face (Intermediate)
+- Business: Business Strategy (Expert), Product Development (Advanced), Market Research (Advanced), Financial Planning (Intermediate), Team Leadership (Expert), Project Management (Advanced), Innovation Management (Expert)
 
 ## Awards and achievements
 - Dr. C.V. Raman Foundation Award (Honor · Innovation Core). Awarded the prestigious Innovative Thinker honor by the Dr. C.V. Raman Foundation. Presented by Ramesh Chennithala, MLA and former Home Minister of Kerala. Earning this award fuels my entrepreneurial vision to develop Artificial Intelligence technologies that make a positive societal impact. Date: Jan 29, 2025; Presenter: R. Chennithala; Authority: CV Raman Fdn.; Distinction: Innovative Thinker. Read: https://bineeshs.vercel.app/blog?slug=dr-cv-raman-award

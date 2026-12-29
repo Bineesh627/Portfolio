@@ -6,7 +6,7 @@
    - images, vendor, fonts   : cache first (instant), refreshed in background
    - Offline navigation      : every route falls back to the cached app shell
    ===================================================================== */
-const VERSION = '654f856ec5';
+const VERSION = 'e531720fbf';
 const CORE = 'core-' + VERSION;
 const RUNTIME = 'runtime-' + VERSION;
 const MAX_RUNTIME_ENTRIES = 120;

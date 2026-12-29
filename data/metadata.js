@@ -3,8 +3,8 @@
 SITE_DATA.pagesMetadata = {
   home: {
     title: "",
-    description: "Bineesh S is a tech entrepreneur, AI developer, and cybersecurity specialist. Co-founder & CAIO of Corepro Techno LLP and Co-founder & CTO of Fitaval. Explore projects, certifications, and blogs.",
-    keywords: "Bineesh S, Bineesh627, Corepro Techno LLP, Portfolio, Founder, CTO, CAIO, Full-Stack Developer, AI Expert, Python Developer, Cybersecurity, Penetration Testing, Ethical Hacking, Machine Learning, Django, React, React Native, Kerala, India"
+    description: "Bineesh S is an AI Engineer and Python developer who builds LLM, RAG and computer vision applications. Explore projects, certifications, and blogs.",
+    keywords: "Bineesh S, Bineesh627, Portfolio, AI Engineer, LLM, RAG, Full-Stack Developer, AI Expert, Python Developer, Cybersecurity, Penetration Testing, Ethical Hacking, Machine Learning, Django, React, React Native, Kerala, India"
   },
   projects: {
     title: "Projects",
@@ -145,7 +145,7 @@ SITE_DATA.projectsMetadata = {
   },
   "19": {
     title: "Fitaval - Multi-Tenant Fitness Business Platform",
-    description: "Fitness business platform with a member mobile app, gym management CRM and super-admin console. Co-founded and led as CTO.",
+    description: "Fitness business platform with a member mobile app, gym management CRM and super-admin console.",
     keywords: "Fitaval, Fitness Platform, Gym CRM, Flutter, React, Multi-tenant SaaS"
   },
   "21": {

@@ -3,16 +3,17 @@ const KNOWLEDGE_TEXT = `
 
 ## Overview
 - Name: Bineesh S
-- Role: Tech-Driven Innovator, AI Engineer, Python Developer, Cybersecurity enthusiast and Tech Entrepreneur
+- Role: AI Engineer, Python Developer and Cybersecurity enthusiast
 - Location: Alappuzha, Kerala, India
 - Core Expertise: Full-stack web development (React, Next.js, Node.js, Django), Machine Learning and Deep Learning (TensorFlow, PyTorch), RAG systems and AI automation, Cybersecurity (penetration testing, ethical hacking, OSINT).
 - Style: Self-taught, proactive, focused on practical, secure and explainable technology.
 
-## Current Roles & Ventures
-- Corepro Techno LLP (Mar 2026 - Present): Co-founder & Chief AI Officer (CAIO), Malappuram, Kerala. Leads AI strategy, product innovation and AI-powered software. Website: https://www.coreprotechno.com
-- Fitaval (Aug 2026 - Present): Co-founder & CTO, part-time, hybrid work mode. A multi-tenant fitness business platform with a member mobile app (Flutter), gym management CRM and super-admin console (React). Website: https://www.fitaval.com
+## Current Roles
+- Freelance (2024 - Present): AI Engineer. Builds AI and machine learning solutions, Python backends and APIs, automation, web applications and websites.
+- Fitaval (Aug 2026 - Present): Software Engineer, part-time, hybrid work mode. A multi-tenant fitness business platform at MVP stage with a member mobile app (Flutter), gym management CRM and super-admin console (React). Website: https://www.fitaval.com
 
 ## Past Experience
+- Corepro Techno LLP (Mar 2026 - Dec 2026): AI Engineer, part-time remote. Led AI strategy and product innovation, and developed AI-powered software and an internal sales CRM.
 - Pydart Intelli Corp Pvt Ltd (Mar 2026 - Aug 2026): Video Editor & AI Content Creator, part-time remote. Worked on AI video generation, image-generation integration and image-fade animations.
 - RedTeam Hacker Academy (Oct - Nov 2024): Cyber Security Intern, Trivandrum. Hands-on basics of hacking methods, security concepts and defensive techniques.
 
